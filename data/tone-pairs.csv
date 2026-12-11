@@ -1,0 +1,84 @@
+#separator:comma
+#html:false
+#columns:Hanzi,Pinyin,Meaning,Audio,TonePair,tags
+#tags column:6
+今天,jīntiān,today,,T1+T1,tp-11
+飞机,fēijī,airplane,,T1+T1,tp-11
+咖啡,kāfēi,coffee,,T1+T1,tp-11
+公司,gōngsī,company,,T1+T1,tp-11
+中国,Zhōngguó,China,,T1+T2,tp-12
+英文,Yīngwén,English language,,T1+T2,tp-12
+欢迎,huānyíng,to welcome,,T1+T2,tp-12
+花园,huāyuán,garden,,T1+T2,tp-12
+开始,kāishǐ,to begin,,T1+T3,tp-13
+身体,shēntǐ,body,,T1+T3,tp-13
+铅笔,qiānbǐ,pencil,,T1+T3,tp-13
+方法,fāngfǎ,method,,T1+T3,tp-13
+工作,gōngzuò,work,,T1+T4,tp-14
+音乐,yīnyuè,music,,T1+T4,tp-14
+天气,tiānqì,weather,,T1+T4,tp-14
+高兴,gāoxìng,happy,,T1+T4,tp-14
+妈妈,māma,mother,,T1+T0,tp-10
+东西,dōngxi,thing,,T1+T0,tp-10
+衣服,yīfu,clothes,,T1+T0,tp-10
+休息,xiūxi,to rest,,T1+T0,tp-10
+明天,míngtiān,tomorrow,,T2+T1,tp-21
+时间,shíjiān,time,,T2+T1,tp-21
+房间,fángjiān,room,,T2+T1,tp-21
+前天,qiántiān,day before yesterday,,T2+T1,tp-21
+银行,yínháng,bank,,T2+T2,tp-22
+学习,xuéxí,to study,,T2+T2,tp-22
+同学,tóngxué,classmate,,T2+T2,tp-22
+完全,wánquán,completely,,T2+T2,tp-22
+啤酒,píjiǔ,beer,,T2+T3,tp-23
+牛奶,niúnǎi,milk,,T2+T3,tp-23
+词典,cídiǎn,dictionary,,T2+T3,tp-23
+还有,háiyǒu,also / still have,,T2+T3,tp-23
+学校,xuéxiào,school,,T2+T4,tp-24
+结束,jiéshù,to end,,T2+T4,tp-24
+同意,tóngyì,to agree,,T2+T4,tp-24
+联系,liánxì,to contact,,T2+T4,tp-24
+朋友,péngyou,friend,,T2+T0,tp-20
+名字,míngzi,name,,T2+T0,tp-20
+时候,shíhou,time / moment,,T2+T0,tp-20
+便宜,piányi,cheap,,T2+T0,tp-20
+老师,lǎoshī,teacher,,T3+T1,tp-31
+北京,Běijīng,Beijing,,T3+T1,tp-31
+火车,huǒchē,train,,T3+T1,tp-31
+手机,shǒujī,mobile phone,,T3+T1,tp-31
+美国,Měiguó,United States,,T3+T2,tp-32
+可能,kěnéng,maybe / possible,,T3+T2,tp-32
+语言,yǔyán,language,,T3+T2,tp-32
+每年,měinián,every year,,T3+T2,tp-32
+你好,nǐhǎo,hello,,T3+T3,tp-33
+水果,shuǐguǒ,fruit,,T3+T3,tp-33
+洗澡,xǐzǎo,to bathe,,T3+T3,tp-33
+可以,kěyǐ,can / may,,T3+T3,tp-33
+考试,kǎoshì,exam,,T3+T4,tp-34
+讨论,tǎolùn,to discuss,,T3+T4,tp-34
+感谢,gǎnxiè,to thank,,T3+T4,tp-34
+请问,qǐngwèn,may I ask,,T3+T4,tp-34
+姐姐,jiějie,older sister,,T3+T0,tp-30
+喜欢,xǐhuan,to like,,T3+T0,tp-30
+我们,wǒmen,we / us,,T3+T0,tp-30
+晚上,wǎnshang,evening,,T3+T0,tp-30
+汽车,qìchē,car,,T4+T1,tp-41
+面包,miànbāo,bread,,T4+T1,tp-41
+上班,shàngbān,to go to work,,T4+T1,tp-41
+电梯,diàntī,elevator,,T4+T1,tp-41
+大学,dàxué,university,,T4+T2,tp-42
+面条,miàntiáo,noodles,,T4+T2,tp-42
+客人,kèrén,guest,,T4+T2,tp-42
+上学,shàngxué,to attend school,,T4+T2,tp-42
+电脑,diànnǎo,computer,,T4+T3,tp-43
+汉语,Hànyǔ,Chinese language,,T4+T3,tp-43
+报纸,bàozhǐ,newspaper,,T4+T3,tp-43
+跳舞,tiàowǔ,to dance,,T4+T3,tp-43
+再见,zàijiàn,goodbye,,T4+T4,tp-44
+电话,diànhuà,telephone,,T4+T4,tp-44
+现在,xiànzài,now,,T4+T4,tp-44
+汉字,Hànzì,Chinese character,,T4+T4,tp-44
+谢谢,xièxie,thank you,,T4+T0,tp-40
+爸爸,bàba,father,,T4+T0,tp-40
+意思,yìsi,meaning,,T4+T0,tp-40
+告诉,gàosu,to tell,,T4+T0,tp-40

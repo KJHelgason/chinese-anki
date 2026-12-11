@@ -1,0 +1,615 @@
+{
+ "found": {
+  "你": [
+   "hsk1w_01_01_ni_0.mp3",
+   "hsk1w_01_01_ni_1.mp3"
+  ],
+  "好": [
+   "hsk1w_01_02_hao_0.mp3",
+   "hsk1w_01_02_hao_1.mp3"
+  ],
+  "我": [
+   "hsk1w_01_03_wo_0.mp3",
+   "hsk1w_01_03_wo_1.mp3"
+  ],
+  "他": [
+   "hsk1w_01_04_ta_0.mp3",
+   "hsk1w_01_04_ta_1.mp3"
+  ],
+  "她": [
+   "hsk1w_01_05_ta_0.mp3",
+   "hsk1w_01_05_ta_1.mp3"
+  ],
+  "我们": [
+   "hsk1w_01_06_women_0.mp3",
+   "hsk1w_01_06_women_1.mp3"
+  ],
+  "是": [
+   "hsk1w_01_07_shi_0.mp3",
+   "hsk1w_01_07_shi_1.mp3"
+  ],
+  "老师": [
+   "hsk1w_01_08_laoshi_0.mp3",
+   "hsk1w_01_08_laoshi_1.mp3"
+  ],
+  "学生": [
+   "hsk1w_01_09_xuesheng_0.mp3",
+   "hsk1w_01_09_xuesheng_1.mp3"
+  ],
+  "吗": [
+   "hsk1w_01_10_ma_0.mp3",
+   "hsk1w_01_10_ma_1.mp3"
+  ],
+  "不": [
+   "hsk1w_01_11_bu_0.mp3",
+   "hsk1w_01_11_bu_1.mp3"
+  ],
+  "很": [
+   "hsk1w_01_12_hen_0.mp3",
+   "hsk1w_01_12_hen_1.mp3"
+  ],
+  "谢谢": [
+   "hsk1w_02_01_xiexie_0.mp3",
+   "hsk1w_02_01_xiexie_1.mp3"
+  ],
+  "不客气": [
+   "hsk1w_02_02_bukeqi_0.mp3",
+   "hsk1w_02_02_bukeqi_1.mp3"
+  ],
+  "再见": [
+   "hsk1w_02_03_zaijian_0.mp3",
+   "hsk1w_02_03_zaijian_1.mp3"
+  ],
+  "对不起": [
+   "hsk1w_02_04_duibuqi_0.mp3",
+   "hsk1w_02_04_duibuqi_1.mp3"
+  ],
+  "没关系": [
+   "hsk1w_02_05_meiguanxi_0.mp3",
+   "hsk1w_02_05_meiguanxi_1.mp3"
+  ],
+  "明天": [
+   "hsk1w_02_06_mingtian_0.mp3",
+   "hsk1w_02_06_mingtian_1.mp3"
+  ],
+  "一": [
+   "hsk1w_02_07_yi_0.mp3",
+   "hsk1w_02_07_yi_1.mp3"
+  ],
+  "二": [
+   "hsk1w_02_08_er_0.mp3",
+   "hsk1w_02_08_er_1.mp3"
+  ],
+  "三": [
+   "hsk1w_02_09_san_0.mp3",
+   "hsk1w_02_09_san_1.mp3"
+  ],
+  "四": [
+   "hsk1w_02_10_si_0.mp3",
+   "hsk1w_02_10_si_1.mp3"
+  ],
+  "五": [
+   "hsk1w_02_11_wu_0.mp3",
+   "hsk1w_02_11_wu_1.mp3"
+  ],
+  "六": [
+   "hsk1w_02_12_liu_0.mp3",
+   "hsk1w_02_12_liu_1.mp3"
+  ],
+  "七": [
+   "hsk1w_02_13_qi_0.mp3",
+   "hsk1w_02_13_qi_1.mp3"
+  ],
+  "八": [
+   "hsk1w_02_14_ba_0.mp3",
+   "hsk1w_02_14_ba_1.mp3"
+  ],
+  "九": [
+   "hsk1w_02_15_jiu_0.mp3",
+   "hsk1w_02_15_jiu_1.mp3"
+  ],
+  "十": [
+   "hsk1w_02_16_shi_0.mp3",
+   "hsk1w_02_16_shi_1.mp3"
+  ],
+  "叫": [
+   "hsk1w_03_01_jiao_0.mp3",
+   "hsk1w_03_01_jiao_1.mp3"
+  ],
+  "什么": [
+   "hsk1w_03_02_shenme_0.mp3",
+   "hsk1w_03_02_shenme_1.mp3"
+  ],
+  "名字": [
+   "hsk1w_03_03_mingzi_0.mp3",
+   "hsk1w_03_03_mingzi_1.mp3"
+  ],
+  "认识": [
+   "hsk1w_03_04_renshi_0.mp3",
+   "hsk1w_03_04_renshi_1.mp3"
+  ],
+  "高兴": [
+   "hsk1w_03_05_gaoxing_0.mp3",
+   "hsk1w_03_05_gaoxing_1.mp3"
+  ],
+  "中国": [
+   "hsk1w_03_06_zhongguo_0.mp3",
+   "hsk1w_03_06_zhongguo_1.mp3"
+  ],
+  "人": [
+   "hsk1w_03_07_ren_0.mp3",
+   "hsk1w_03_07_ren_1.mp3"
+  ],
+  "哪": [
+   "hsk1w_03_08_na_0.mp3",
+   "hsk1w_03_08_na_1.mp3"
+  ],
+  "这": [
+   "hsk1w_03_09_zhe_0.mp3",
+   "hsk1w_03_09_zhe_1.mp3"
+  ],
+  "那": [
+   "hsk1w_03_10_na_0.mp3",
+   "hsk1w_03_10_na_1.mp3"
+  ],
+  "的": [
+   "hsk1w_04_01_de_0.mp3",
+   "hsk1w_04_01_de_1.mp3"
+  ],
+  "汉语": [
+   "hsk1w_04_02_hanyu_0.mp3",
+   "hsk1w_04_02_hanyu_1.mp3"
+  ],
+  "谁": [
+   "hsk1w_04_03_shei_0.mp3",
+   "hsk1w_04_03_shei_1.mp3"
+  ],
+  "朋友": [
+   "hsk1w_04_04_pengyou_0.mp3",
+   "hsk1w_04_04_pengyou_1.mp3"
+  ],
+  "同学": [
+   "hsk1w_04_05_tongxue_0.mp3",
+   "hsk1w_04_05_tongxue_1.mp3"
+  ],
+  "都": [
+   "hsk1w_04_06_dou_0.mp3",
+   "hsk1w_04_06_dou_1.mp3"
+  ],
+  "也": [
+   "hsk1w_04_07_ye_0.mp3",
+   "hsk1w_04_07_ye_1.mp3"
+  ],
+  "和": [
+   "hsk1w_04_08_he_0.mp3",
+   "hsk1w_04_08_he_1.mp3"
+  ],
+  "学习": [
+   "hsk1w_04_09_xuexi_0.mp3",
+   "hsk1w_04_09_xuexi_1.mp3"
+  ],
+  "书": [
+   "hsk1w_04_10_shu_0.mp3",
+   "hsk1w_04_10_shu_1.mp3"
+  ],
+  "今天": [
+   "hsk1w_05_01_jintian_0.mp3",
+   "hsk1w_05_01_jintian_1.mp3"
+  ],
+  "家": [
+   "hsk1w_05_02_jia_0.mp3",
+   "hsk1w_05_02_jia_1.mp3"
+  ],
+  "爸爸": [
+   "hsk1w_05_03_baba_0.mp3",
+   "hsk1w_05_03_baba_1.mp3"
+  ],
+  "妈妈": [
+   "hsk1w_05_04_mama_0.mp3",
+   "hsk1w_05_04_mama_1.mp3"
+  ],
+  "儿子": [
+   "hsk1w_05_05_erzi_0.mp3",
+   "hsk1w_05_05_erzi_1.mp3"
+  ],
+  "女儿": [
+   "hsk1w_05_06_nuer_0.mp3",
+   "hsk1w_05_06_nuer_1.mp3"
+  ],
+  "有": [
+   "hsk1w_05_07_you_0.mp3",
+   "hsk1w_05_07_you_1.mp3"
+  ],
+  "没有": [
+   "hsk1w_05_08_meiyou_0.mp3",
+   "hsk1w_05_08_meiyou_1.mp3"
+  ],
+  "几": [
+   "hsk1w_05_09_ji_0.mp3",
+   "hsk1w_05_09_ji_1.mp3"
+  ],
+  "个": [
+   "hsk1w_05_10_ge_0.mp3",
+   "hsk1w_05_10_ge_1.mp3"
+  ],
+  "岁": [
+   "hsk1w_05_11_sui_0.mp3",
+   "hsk1w_05_11_sui_1.mp3"
+  ],
+  "年": [
+   "hsk1w_05_12_nian_0.mp3",
+   "hsk1w_05_12_nian_1.mp3"
+  ],
+  "狗": [
+   "hsk1w_05_13_gou_0.mp3",
+   "hsk1w_05_13_gou_1.mp3"
+  ],
+  "猫": [
+   "hsk1w_05_14_mao_0.mp3",
+   "hsk1w_05_14_mao_1.mp3"
+  ],
+  "大": [
+   "hsk1w_05_15_da_0.mp3",
+   "hsk1w_05_15_da_1.mp3"
+  ],
+  "小": [
+   "hsk1w_05_16_xiao_0.mp3",
+   "hsk1w_05_16_xiao_1.mp3"
+  ],
+  "会": [
+   "hsk1w_06_01_hui_0.mp3",
+   "hsk1w_06_01_hui_1.mp3"
+  ],
+  "说": [
+   "hsk1w_06_02_shuo_0.mp3",
+   "hsk1w_06_02_shuo_1.mp3"
+  ],
+  "写": [
+   "hsk1w_06_03_xie_0.mp3",
+   "hsk1w_06_03_xie_1.mp3"
+  ],
+  "读": [
+   "hsk1w_06_04_du_0.mp3",
+   "hsk1w_06_04_du_1.mp3"
+  ],
+  "看": [
+   "hsk1w_06_05_kan_0.mp3",
+   "hsk1w_06_05_kan_1.mp3"
+  ],
+  "听": [
+   "hsk1w_06_06_ting_0.mp3",
+   "hsk1w_06_06_ting_1.mp3"
+  ],
+  "字": [
+   "hsk1w_06_07_zi_0.mp3",
+   "hsk1w_06_07_zi_1.mp3"
+  ],
+  "一点儿": [
+   "hsk1w_06_08_yidianr_0.mp3",
+   "hsk1w_06_08_yidianr_1.mp3"
+  ],
+  "电视": [
+   "hsk1w_06_09_dianshi_0.mp3",
+   "hsk1w_06_09_dianshi_1.mp3"
+  ],
+  "电影": [
+   "hsk1w_06_10_dianying_0.mp3",
+   "hsk1w_06_10_dianying_1.mp3"
+  ],
+  "昨天": [
+   "hsk1w_07_01_zuotian_0.mp3",
+   "hsk1w_07_01_zuotian_1.mp3"
+  ],
+  "月": [
+   "hsk1w_07_02_yue_0.mp3",
+   "hsk1w_07_02_yue_1.mp3"
+  ],
+  "号": [
+   "hsk1w_07_03_hao_0.mp3",
+   "hsk1w_07_03_hao_1.mp3"
+  ],
+  "星期": [
+   "hsk1w_07_04_xingqi_0.mp3",
+   "hsk1w_07_04_xingqi_1.mp3"
+  ],
+  "去": [
+   "hsk1w_07_05_qu_0.mp3",
+   "hsk1w_07_05_qu_1.mp3"
+  ],
+  "上午": [
+   "hsk1w_07_06_shangwu_0.mp3",
+   "hsk1w_07_06_shangwu_1.mp3"
+  ],
+  "中午": [
+   "hsk1w_07_07_zhongwu_0.mp3",
+   "hsk1w_07_07_zhongwu_1.mp3"
+  ],
+  "下午": [
+   "hsk1w_07_08_xiawu_0.mp3",
+   "hsk1w_07_08_xiawu_1.mp3"
+  ],
+  "学校": [
+   "hsk1w_07_09_xuexiao_0.mp3",
+   "hsk1w_07_09_xuexiao_1.mp3"
+  ],
+  "想": [
+   "hsk1w_08_01_xiang_0.mp3",
+   "hsk1w_08_01_xiang_1.mp3"
+  ],
+  "喝": [
+   "hsk1w_08_02_he_0.mp3",
+   "hsk1w_08_02_he_1.mp3"
+  ],
+  "吃": [
+   "hsk1w_08_03_chi_0.mp3",
+   "hsk1w_08_03_chi_1.mp3"
+  ],
+  "茶": [
+   "hsk1w_08_04_cha_0.mp3",
+   "hsk1w_08_04_cha_1.mp3"
+  ],
+  "水": [
+   "hsk1w_08_05_shui_0.mp3",
+   "hsk1w_08_05_shui_1.mp3"
+  ],
+  "米饭": [
+   "hsk1w_08_06_mifan_0.mp3",
+   "hsk1w_08_06_mifan_1.mp3"
+  ],
+  "菜": [
+   "hsk1w_08_07_cai_0.mp3",
+   "hsk1w_08_07_cai_1.mp3"
+  ],
+  "苹果": [
+   "hsk1w_08_08_pingguo_0.mp3",
+   "hsk1w_08_08_pingguo_1.mp3"
+  ],
+  "水果": [
+   "hsk1w_08_09_shuiguo_0.mp3",
+   "hsk1w_08_09_shuiguo_1.mp3"
+  ],
+  "杯子": [
+   "hsk1w_08_10_beizi_0.mp3",
+   "hsk1w_08_10_beizi_1.mp3"
+  ],
+  "在": [
+   "hsk1w_09_01_zai_0.mp3",
+   "hsk1w_09_01_zai_1.mp3"
+  ],
+  "哪儿": [
+   "hsk1w_09_02_nar_0.mp3",
+   "hsk1w_09_02_nar_1.mp3"
+  ],
+  "工作": [
+   "hsk1w_09_03_gongzuo_0.mp3",
+   "hsk1w_09_03_gongzuo_1.mp3"
+  ],
+  "医生": [
+   "hsk1w_09_04_yisheng_0.mp3",
+   "hsk1w_09_04_yisheng_1.mp3"
+  ],
+  "医院": [
+   "hsk1w_09_05_yiyuan_0.mp3",
+   "hsk1w_09_05_yiyuan_1.mp3"
+  ],
+  "商店": [
+   "hsk1w_09_06_shangdian_0.mp3",
+   "hsk1w_09_06_shangdian_1.mp3"
+  ],
+  "饭店": [
+   "hsk1w_09_07_fandian_0.mp3"
+  ],
+  "呢": [
+   "hsk1w_09_08_ne_0.mp3",
+   "hsk1w_09_08_ne_1.mp3"
+  ],
+  "能": [
+   "hsk1w_10_01_neng_0.mp3",
+   "hsk1w_10_01_neng_1.mp3"
+  ],
+  "坐": [
+   "hsk1w_10_02_zuo_0.mp3",
+   "hsk1w_10_02_zuo_1.mp3"
+  ],
+  "请": [
+   "hsk1w_10_03_qing_0.mp3",
+   "hsk1w_10_03_qing_1.mp3"
+  ],
+  "里": [
+   "hsk1w_10_04_li_0.mp3",
+   "hsk1w_10_04_li_1.mp3"
+  ],
+  "前面": [
+   "hsk1w_10_05_qianmian_0.mp3",
+   "hsk1w_10_05_qianmian_1.mp3"
+  ],
+  "后面": [
+   "hsk1w_10_06_houmian_0.mp3",
+   "hsk1w_10_06_houmian_1.mp3"
+  ],
+  "上": [
+   "hsk1w_10_07_shang_0.mp3",
+   "hsk1w_10_07_shang_1.mp3"
+  ],
+  "下": [
+   "hsk1w_10_08_xia_0.mp3",
+   "hsk1w_10_08_xia_1.mp3"
+  ],
+  "桌子": [
+   "hsk1w_10_09_zhuozi_0.mp3",
+   "hsk1w_10_09_zhuozi_1.mp3"
+  ],
+  "椅子": [
+   "hsk1w_10_10_yizi_0.mp3",
+   "hsk1w_10_10_yizi_1.mp3"
+  ],
+  "东西": [
+   "hsk1w_10_11_dongxi_0.mp3",
+   "hsk1w_10_11_dongxi_1.mp3"
+  ],
+  "现在": [
+   "hsk1w_11_01_xianzai_0.mp3",
+   "hsk1w_11_01_xianzai_1.mp3"
+  ],
+  "点": [
+   "hsk1w_11_02_dian_0.mp3",
+   "hsk1w_11_02_dian_1.mp3"
+  ],
+  "分钟": [
+   "hsk1w_11_03_fenzhong_0.mp3",
+   "hsk1w_11_03_fenzhong_1.mp3"
+  ],
+  "睡觉": [
+   "hsk1w_11_04_shuijiao_0.mp3",
+   "hsk1w_11_04_shuijiao_1.mp3"
+  ],
+  "打电话": [
+   "hsk1w_11_05_dadianhua_0.mp3",
+   "hsk1w_11_05_dadianhua_1.mp3"
+  ],
+  "喂": [
+   "hsk1w_11_06_wei_0.mp3",
+   "hsk1w_11_06_wei_1.mp3"
+  ],
+  "时候": [
+   "hsk1w_11_07_shihou_0.mp3",
+   "hsk1w_11_07_shihou_1.mp3"
+  ],
+  "两": [
+   "hsk1w_11_08_liang_0.mp3",
+   "hsk1w_11_08_liang_1.mp3"
+  ],
+  "天气": [
+   "hsk1w_12_01_tianqi_0.mp3",
+   "hsk1w_12_01_tianqi_1.mp3"
+  ],
+  "怎么样": [
+   "hsk1w_12_02_zenmeyang_0.mp3",
+   "hsk1w_12_02_zenmeyang_1.mp3"
+  ],
+  "冷": [
+   "hsk1w_12_03_leng_0.mp3",
+   "hsk1w_12_03_leng_1.mp3"
+  ],
+  "热": [
+   "hsk1w_12_04_re_0.mp3",
+   "hsk1w_12_04_re_1.mp3"
+  ],
+  "下雨": [
+   "hsk1w_12_05_xiayu_0.mp3",
+   "hsk1w_12_05_xiayu_1.mp3"
+  ],
+  "怎么": [
+   "hsk1w_12_06_zenme_0.mp3",
+   "hsk1w_12_06_zenme_1.mp3"
+  ],
+  "太": [
+   "hsk1w_12_07_tai_0.mp3",
+   "hsk1w_12_07_tai_1.mp3"
+  ],
+  "了": [
+   "hsk1w_12_08_le_0.mp3",
+   "hsk1w_12_08_le_1.mp3"
+  ],
+  "喜欢": [
+   "hsk1w_12_09_xihuan_0.mp3",
+   "hsk1w_12_09_xihuan_1.mp3"
+  ],
+  "做": [
+   "hsk1w_13_01_zuo_0.mp3",
+   "hsk1w_13_01_zuo_1.mp3"
+  ],
+  "看见": [
+   "hsk1w_13_02_kanjian_0.mp3",
+   "hsk1w_13_02_kanjian_1.mp3"
+  ],
+  "爱": [
+   "hsk1w_13_03_ai_0.mp3",
+   "hsk1w_13_03_ai_1.mp3"
+  ],
+  "先生": [
+   "hsk1w_13_04_xiansheng_0.mp3",
+   "hsk1w_13_04_xiansheng_1.mp3"
+  ],
+  "小姐": [
+   "hsk1w_13_05_xiaojie_0.mp3",
+   "hsk1w_13_05_xiaojie_1.mp3"
+  ],
+  "电脑": [
+   "hsk1w_13_06_diannao_0.mp3",
+   "hsk1w_13_06_diannao_1.mp3"
+  ],
+  "开": [
+   "hsk1w_13_07_kai_0.mp3",
+   "hsk1w_13_07_kai_1.mp3"
+  ],
+  "本": [
+   "hsk1w_13_08_ben_0.mp3",
+   "hsk1w_13_08_ben_1.mp3"
+  ],
+  "买": [
+   "hsk1w_14_01_mai_0.mp3",
+   "hsk1w_14_01_mai_1.mp3"
+  ],
+  "衣服": [
+   "hsk1w_14_02_yifu_0.mp3",
+   "hsk1w_14_02_yifu_1.mp3"
+  ],
+  "钱": [
+   "hsk1w_14_03_qian_0.mp3",
+   "hsk1w_14_03_qian_1.mp3"
+  ],
+  "块": [
+   "hsk1w_14_04_kuai_0.mp3"
+  ],
+  "多少": [
+   "hsk1w_14_05_duoshao_0.mp3",
+   "hsk1w_14_05_duoshao_1.mp3"
+  ],
+  "些": [
+   "hsk1w_14_06_xie_0.mp3",
+   "hsk1w_14_06_xie_1.mp3"
+  ],
+  "少": [
+   "hsk1w_14_07_shao_0.mp3",
+   "hsk1w_14_07_shao_1.mp3"
+  ],
+  "多": [
+   "hsk1w_14_08_duo_0.mp3",
+   "hsk1w_14_08_duo_1.mp3"
+  ],
+  "漂亮": [
+   "hsk1w_14_09_piaoliang_0.mp3",
+   "hsk1w_14_09_piaoliang_1.mp3"
+  ],
+  "飞机": [
+   "hsk1w_15_01_feiji_0.mp3",
+   "hsk1w_15_01_feiji_1.mp3"
+  ],
+  "出租车": [
+   "hsk1w_15_02_chuzuche_0.mp3",
+   "hsk1w_15_02_chuzuche_1.mp3"
+  ],
+  "火车站": [
+   "hsk1w_15_03_huochezhan_0.mp3",
+   "hsk1w_15_03_huochezhan_1.mp3"
+  ],
+  "回": [
+   "hsk1w_15_04_hui_0.mp3",
+   "hsk1w_15_04_hui_1.mp3"
+  ],
+  "来": [
+   "hsk1w_15_05_lai_0.mp3",
+   "hsk1w_15_05_lai_1.mp3"
+  ],
+  "北京": [
+   "hsk1w_15_06_beijing_0.mp3",
+   "hsk1w_15_06_beijing_1.mp3"
+  ],
+  "住": [
+   "hsk1w_15_07_zhu_0.mp3",
+   "hsk1w_15_07_zhu_1.mp3"
+  ]
+ },
+ "missing": []
+}

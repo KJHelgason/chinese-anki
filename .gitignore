@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Generated / regeneratable artifacts (rebuild via `uv run scripts/gen_audio.py && uv run scripts/build_all.py`)
+dist/*.apkg
+archive/
+
+# Generated TTS clips (free edge-tts; human Forvo/Commons audio IS tracked!)
+media/hsk1/hsk1s_*.mp3
+media/hsk1/hsk1x_*.mp3
+media/hsk1/hsk1d_*.mp3
+media/hsk1/hsk1u_*.mp3
+media/hsk2/
+media/conversational/
+
+# OS / Editor
+.DS_Store
+*.swp
+.env

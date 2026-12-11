@@ -1,0 +1,84 @@
+#separator:comma
+#html:false
+#columns:Hanzi,Pinyin,Meaning,Audio,TonePair,tags
+#tags column:6
+今天,jīntiān,today,[sound:tp11_jintian_h0.wav][sound:tp11_jintian_h1.wav],T1+T1,tp-11 src-human
+飞机,fēijī,airplane,[sound:tp11_feiji_forvo0.mp3][sound:tp11_feiji_forvo1.mp3],T1+T1,tp-11 src-forvo
+咖啡,kāfēi,coffee,[sound:tp11_kafei_h0.wav],T1+T1,tp-11 src-human
+公司,gōngsī,company,[sound:tp11_gongsi_h0.wav],T1+T1,tp-11 src-human
+中国,Zhōngguó,China,[sound:tp12_zhongguo_h0.wav][sound:tp12_zhongguo_h1.wav],T1+T2,tp-12 src-human
+英文,Yīngwén,English language,[sound:tp12_yingwen_forvo0.mp3][sound:tp12_yingwen_forvo1.mp3],T1+T2,tp-12 src-forvo
+欢迎,huānyíng,to welcome,[sound:tp12_huanying_h0.wav][sound:tp12_huanying_h1.wav],T1+T2,tp-12 src-human
+花园,huāyuán,garden,[sound:tp12_huayuan_forvo0.mp3][sound:tp12_huayuan_forvo1.mp3],T1+T2,tp-12 src-forvo
+开始,kāishǐ,to begin,[sound:tp13_kaishi_forvo0.mp3][sound:tp13_kaishi_forvo1.mp3],T1+T3,tp-13 src-forvo
+身体,shēntǐ,body,[sound:tp13_shenti_forvo0.mp3][sound:tp13_shenti_forvo1.mp3],T1+T3,tp-13 src-forvo
+铅笔,qiānbǐ,pencil,[sound:tp13_qianbi_h0.wav],T1+T3,tp-13 src-human
+方法,fāngfǎ,method,[sound:tp13_fangfa_h0.wav][sound:tp13_fangfa_h1.wav],T1+T3,tp-13 src-human
+工作,gōngzuò,work,[sound:tp14_gongzuo_forvo0.mp3][sound:tp14_gongzuo_forvo1.mp3],T1+T4,tp-14 src-forvo
+音乐,yīnyuè,music,[sound:tp14_yinyue_h0.wav][sound:tp14_yinyue_h1.wav],T1+T4,tp-14 src-human
+天气,tiānqì,weather,[sound:tp14_tianqi_forvo0.mp3][sound:tp14_tianqi_forvo1.mp3],T1+T4,tp-14 src-forvo
+高兴,gāoxìng,happy,[sound:tp14_gaoxing_forvo0.mp3][sound:tp14_gaoxing_forvo1.mp3],T1+T4,tp-14 src-forvo
+妈妈,māma,mother,[sound:tp10_mama_h0.wav],T1+T0,tp-10 src-human
+东西,dōngxi,thing,[sound:tp10_dongxi_forvo0.mp3][sound:tp10_dongxi_forvo1.mp3],T1+T0,tp-10 src-forvo
+衣服,yīfu,clothes,[sound:tp10_yifu_h0.wav],T1+T0,tp-10 src-human
+休息,xiūxi,to rest,[sound:tp10_xiuxi_forvo0.mp3][sound:tp10_xiuxi_forvo1.mp3],T1+T0,tp-10 src-forvo
+明天,míngtiān,tomorrow,[sound:tp21_mingtian_h0.wav][sound:tp21_mingtian_h1.wav],T2+T1,tp-21 src-human
+时间,shíjiān,time,[sound:tp21_shijian_h0.wav],T2+T1,tp-21 src-human
+房间,fángjiān,room,[sound:tp21_fangjian_forvo0.mp3][sound:tp21_fangjian_forvo1.mp3],T2+T1,tp-21 src-forvo
+前天,qiántiān,day before yesterday,[sound:tp21_qiantian_forvo0.mp3][sound:tp21_qiantian_forvo1.mp3],T2+T1,tp-21 src-forvo
+银行,yínháng,bank,[sound:tp22_yinhang_forvo0.mp3][sound:tp22_yinhang_forvo1.mp3],T2+T2,tp-22 src-forvo
+学习,xuéxí,to study,[sound:tp22_xuexi_h0.wav],T2+T2,tp-22 src-human
+同学,tóngxué,classmate,[sound:tp22_tongxue_forvo0.mp3][sound:tp22_tongxue_forvo1.mp3],T2+T2,tp-22 src-forvo
+完全,wánquán,completely,[sound:tp22_wanquan_h0.wav][sound:tp22_wanquan_h1.wav],T2+T2,tp-22 src-human
+啤酒,píjiǔ,beer,[sound:tp23_pijiu_h0.wav],T2+T3,tp-23 src-human
+牛奶,niúnǎi,milk,[sound:tp23_niunai_h0.wav],T2+T3,tp-23 src-human
+词典,cídiǎn,dictionary,[sound:tp23_cidian_forvo0.mp3][sound:tp23_cidian_forvo1.mp3],T2+T3,tp-23 src-forvo
+还有,háiyǒu,also / still have,[sound:tp23_haiyou_forvo0.mp3][sound:tp23_haiyou_forvo1.mp3],T2+T3,tp-23 src-forvo
+学校,xuéxiào,school,[sound:tp24_xuexiao_h0.wav],T2+T4,tp-24 src-human
+结束,jiéshù,to end,[sound:tp24_jieshu_forvo0.mp3][sound:tp24_jieshu_forvo1.mp3],T2+T4,tp-24 src-forvo
+同意,tóngyì,to agree,[sound:tp24_tongyi_h0.wav],T2+T4,tp-24 src-human
+联系,liánxì,to contact,[sound:tp24_lianxi_h0.wav][sound:tp24_lianxi_h1.wav],T2+T4,tp-24 src-human
+朋友,péngyou,friend,[sound:tp20_pengyou_h0.wav],T2+T0,tp-20 src-human
+名字,míngzi,name,[sound:tp20_mingzi_forvo0.mp3][sound:tp20_mingzi_forvo1.mp3],T2+T0,tp-20 src-forvo
+时候,shíhou,time / moment,[sound:tp20_shihou_h0.wav],T2+T0,tp-20 src-human
+便宜,piányi,cheap,[sound:tp20_pianyi_h0.wav],T2+T0,tp-20 src-human
+老师,lǎoshī,teacher,[sound:tp31_laoshi_h0.wav],T3+T1,tp-31 src-human
+北京,Běijīng,Beijing,[sound:tp31_beijing_forvo0.mp3][sound:tp31_beijing_forvo1.mp3],T3+T1,tp-31 src-forvo
+火车,huǒchē,train,[sound:tp31_huoche_h0.wav],T3+T1,tp-31 src-human
+手机,shǒujī,mobile phone,[sound:tp31_shouji_h0.wav],T3+T1,tp-31 src-human
+美国,Měiguó,United States,[sound:tp32_meiguo_h0.wav],T3+T2,tp-32 src-human
+可能,kěnéng,maybe / possible,[sound:tp32_keneng_forvo0.mp3][sound:tp32_keneng_forvo1.mp3],T3+T2,tp-32 src-forvo
+语言,yǔyán,language,[sound:tp32_yuyan_h0.wav],T3+T2,tp-32 src-human
+每年,měinián,every year,[sound:tp32_meinian_forvo0.mp3][sound:tp32_meinian_forvo1.mp3],T3+T2,tp-32 src-forvo
+你好,nǐhǎo,hello,[sound:tp33_nihao_h0.wav][sound:tp33_nihao_h1.wav],T3+T3,tp-33 src-human
+水果,shuǐguǒ,fruit,[sound:tp33_shuiguo_h0.wav],T3+T3,tp-33 src-human
+洗澡,xǐzǎo,to bathe,[sound:tp33_xizao_forvo0.mp3][sound:tp33_xizao_forvo1.mp3],T3+T3,tp-33 src-forvo
+可以,kěyǐ,can / may,[sound:tp33_keyi_h0.wav],T3+T3,tp-33 src-human
+考试,kǎoshì,exam,[sound:tp34_kaoshi_forvo0.mp3][sound:tp34_kaoshi_forvo1.mp3],T3+T4,tp-34 src-forvo
+讨论,tǎolùn,to discuss,[sound:tp34_taolun_h0.wav],T3+T4,tp-34 src-human
+感谢,gǎnxiè,to thank,[sound:tp34_ganxie_h0.wav][sound:tp34_ganxie_h1.wav],T3+T4,tp-34 src-human
+请问,qǐngwèn,may I ask,[sound:tp34_qingwen_h0.wav],T3+T4,tp-34 src-human
+姐姐,jiějie,older sister,[sound:tp30_jiejie_forvo0.mp3][sound:tp30_jiejie_forvo1.mp3],T3+T0,tp-30 src-forvo
+喜欢,xǐhuan,to like,[sound:tp30_xihuan_h0.wav],T3+T0,tp-30 src-human
+我们,wǒmen,we / us,[sound:tp30_women_h0.wav][sound:tp30_women_h1.wav],T3+T0,tp-30 src-human
+晚上,wǎnshang,evening,[sound:tp30_wanshang_h0.wav],T3+T0,tp-30 src-human
+汽车,qìchē,car,[sound:tp41_qiche_forvo0.mp3][sound:tp41_qiche_forvo1.mp3],T4+T1,tp-41 src-forvo
+面包,miànbāo,bread,[sound:tp41_mianbao_h0.wav],T4+T1,tp-41 src-human
+上班,shàngbān,to go to work,[sound:tp41_shangban_forvo0.mp3][sound:tp41_shangban_forvo1.mp3],T4+T1,tp-41 src-forvo
+电梯,diàntī,elevator,[sound:tp41_dianti_forvo0.mp3][sound:tp41_dianti_forvo1.mp3],T4+T1,tp-41 src-forvo
+大学,dàxué,university,[sound:tp42_daxue_h0.wav],T4+T2,tp-42 src-human
+面条,miàntiáo,noodles,[sound:tp42_miantiao_forvo0.mp3][sound:tp42_miantiao_forvo1.mp3],T4+T2,tp-42 src-forvo
+客人,kèrén,guest,[sound:tp42_keren_h0.wav],T4+T2,tp-42 src-human
+上学,shàngxué,to attend school,[sound:tp42_shangxue_forvo0.mp3][sound:tp42_shangxue_forvo1.mp3],T4+T2,tp-42 src-forvo
+电脑,diànnǎo,computer,[sound:tp43_diannao_h0.wav],T4+T3,tp-43 src-human
+汉语,Hànyǔ,Chinese language,[sound:tp43_hanyu_forvo0.mp3][sound:tp43_hanyu_forvo1.mp3],T4+T3,tp-43 src-forvo
+报纸,bàozhǐ,newspaper,[sound:tp43_baozhi_h0.wav],T4+T3,tp-43 src-human
+跳舞,tiàowǔ,to dance,[sound:tp43_tiaowu_forvo0.mp3][sound:tp43_tiaowu_forvo1.mp3],T4+T3,tp-43 src-forvo
+再见,zàijiàn,goodbye,[sound:tp44_zaijian_forvo0.mp3][sound:tp44_zaijian_forvo1.mp3],T4+T4,tp-44 src-forvo
+电话,diànhuà,telephone,[sound:tp44_dianhua_h0.wav],T4+T4,tp-44 src-human
+现在,xiànzài,now,[sound:tp44_xianzai_h0.wav],T4+T4,tp-44 src-human
+汉字,Hànzì,Chinese character,[sound:tp44_hanzi_h0.wav],T4+T4,tp-44 src-human
+谢谢,xièxie,thank you,[sound:tp40_xiexie_h0.wav],T4+T0,tp-40 src-human
+爸爸,bàba,father,[sound:tp40_baba_h0.wav],T4+T0,tp-40 src-human
+意思,yìsi,meaning,[sound:tp40_yisi_forvo0.mp3][sound:tp40_yisi_forvo1.mp3],T4+T0,tp-40 src-forvo
+告诉,gàosu,to tell,[sound:tp40_gaosu_forvo0.mp3][sound:tp40_gaosu_forvo1.mp3],T4+T0,tp-40 src-forvo

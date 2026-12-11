@@ -1,0 +1,1121 @@
+{
+ "sent:1:1": {
+  "slow": "hsk1s_01_01_ni_slow.mp3"
+ },
+ "sent:1:2": {
+  "slow": "hsk1s_01_02_hao_slow.mp3"
+ },
+ "sent:1:3": {
+  "slow": "hsk1s_01_03_wo_slow.mp3"
+ },
+ "sent:1:4": {
+  "slow": "hsk1s_01_04_ta_slow.mp3"
+ },
+ "sent:1:5": {
+  "slow": "hsk1s_01_05_ta_slow.mp3"
+ },
+ "sent:1:6": {
+  "slow": "hsk1s_01_06_women_slow.mp3"
+ },
+ "sent:1:7": {
+  "slow": "hsk1s_01_07_shi_slow.mp3"
+ },
+ "sent:1:8": {
+  "slow": "hsk1s_01_08_laoshi_slow.mp3"
+ },
+ "sent:1:9": {
+  "slow": "hsk1s_01_09_xuesheng_slow.mp3"
+ },
+ "sent:1:10": {
+  "slow": "hsk1s_01_10_ma_slow.mp3"
+ },
+ "sent:1:11": {
+  "slow": "hsk1s_01_11_bu_slow.mp3"
+ },
+ "sent:1:12": {
+  "slow": "hsk1s_01_12_hen_slow.mp3"
+ },
+ "extra:1:1": {
+  "slow": "hsk1x_01_01_slow.mp3",
+  "normal": "hsk1x_01_01.mp3"
+ },
+ "extra:1:2": {
+  "slow": "hsk1x_01_02_slow.mp3",
+  "normal": "hsk1x_01_02.mp3"
+ },
+ "extra:1:3": {
+  "slow": "hsk1x_01_03_slow.mp3",
+  "normal": "hsk1x_01_03.mp3"
+ },
+ "extra:1:4": {
+  "slow": "hsk1x_01_04_slow.mp3",
+  "normal": "hsk1x_01_04.mp3"
+ },
+ "extra:1:5": {
+  "slow": "hsk1x_01_05_slow.mp3",
+  "normal": "hsk1x_01_05.mp3"
+ },
+ "dlg:1:1:q": {
+  "slow": "hsk1d_01_01_q_slow.mp3",
+  "normal": "hsk1d_01_01_q.mp3"
+ },
+ "dlg:1:1:a": {
+  "slow": "hsk1d_01_01_a_slow.mp3",
+  "normal": "hsk1d_01_01_a.mp3"
+ },
+ "dlg:1:2:q": {
+  "slow": "hsk1d_01_02_q_slow.mp3",
+  "normal": "hsk1d_01_02_q.mp3"
+ },
+ "dlg:1:2:a": {
+  "slow": "hsk1d_01_02_a_slow.mp3",
+  "normal": "hsk1d_01_02_a.mp3"
+ },
+ "dlg:1:3:q": {
+  "slow": "hsk1d_01_03_q_slow.mp3",
+  "normal": "hsk1d_01_03_q.mp3"
+ },
+ "dlg:1:3:a": {
+  "slow": "hsk1d_01_03_a_slow.mp3",
+  "normal": "hsk1d_01_03_a.mp3"
+ },
+ "sent:2:1": {
+  "slow": "hsk1s_02_01_xiexie_slow.mp3"
+ },
+ "sent:2:2": {
+  "slow": "hsk1s_02_02_bukeqi_slow.mp3"
+ },
+ "sent:2:3": {
+  "slow": "hsk1s_02_03_zaijian_slow.mp3"
+ },
+ "sent:2:4": {
+  "slow": "hsk1s_02_04_duibuqi_slow.mp3"
+ },
+ "sent:2:5": {
+  "slow": "hsk1s_02_05_meiguanxi_slow.mp3"
+ },
+ "sent:2:6": {
+  "slow": "hsk1s_02_06_mingtian_slow.mp3"
+ },
+ "sent:2:7": {
+  "slow": "hsk1s_02_07_yi_slow.mp3"
+ },
+ "sent:2:8": {
+  "slow": "hsk1s_02_08_er_slow.mp3"
+ },
+ "sent:2:9": {
+  "slow": "hsk1s_02_09_san_slow.mp3"
+ },
+ "sent:2:10": {
+  "slow": "hsk1s_02_10_si_slow.mp3"
+ },
+ "sent:2:11": {
+  "slow": "hsk1s_02_11_wu_slow.mp3"
+ },
+ "sent:2:12": {
+  "slow": "hsk1s_02_12_liu_slow.mp3"
+ },
+ "sent:2:13": {
+  "slow": "hsk1s_02_13_qi_slow.mp3"
+ },
+ "sent:2:14": {
+  "slow": "hsk1s_02_14_ba_slow.mp3"
+ },
+ "sent:2:15": {
+  "slow": "hsk1s_02_15_jiu_slow.mp3"
+ },
+ "sent:2:16": {
+  "slow": "hsk1s_02_16_shi_slow.mp3"
+ },
+ "extra:2:1": {
+  "slow": "hsk1x_02_01_slow.mp3",
+  "normal": "hsk1x_02_01.mp3"
+ },
+ "extra:2:2": {
+  "slow": "hsk1x_02_02_slow.mp3",
+  "normal": "hsk1x_02_02.mp3"
+ },
+ "extra:2:3": {
+  "slow": "hsk1x_02_03_slow.mp3",
+  "normal": "hsk1x_02_03.mp3"
+ },
+ "extra:2:4": {
+  "slow": "hsk1x_02_04_slow.mp3",
+  "normal": "hsk1x_02_04.mp3"
+ },
+ "extra:2:5": {
+  "slow": "hsk1x_02_05_slow.mp3",
+  "normal": "hsk1x_02_05.mp3"
+ },
+ "dlg:2:1:q": {
+  "slow": "hsk1d_02_01_q_slow.mp3",
+  "normal": "hsk1d_02_01_q.mp3"
+ },
+ "dlg:2:1:a": {
+  "slow": "hsk1d_02_01_a_slow.mp3",
+  "normal": "hsk1d_02_01_a.mp3"
+ },
+ "dlg:2:2:q": {
+  "slow": "hsk1d_02_02_q_slow.mp3",
+  "normal": "hsk1d_02_02_q.mp3"
+ },
+ "dlg:2:2:a": {
+  "slow": "hsk1d_02_02_a_slow.mp3",
+  "normal": "hsk1d_02_02_a.mp3"
+ },
+ "dlg:2:3:q": {
+  "slow": "hsk1d_02_03_q_slow.mp3",
+  "normal": "hsk1d_02_03_q.mp3"
+ },
+ "dlg:2:3:a": {
+  "slow": "hsk1d_02_03_a_slow.mp3",
+  "normal": "hsk1d_02_03_a.mp3"
+ },
+ "sent:3:1": {
+  "slow": "hsk1s_03_01_jiao_slow.mp3"
+ },
+ "sent:3:2": {
+  "slow": "hsk1s_03_02_shenme_slow.mp3"
+ },
+ "sent:3:3": {
+  "slow": "hsk1s_03_03_mingzi_slow.mp3"
+ },
+ "sent:3:4": {
+  "slow": "hsk1s_03_04_renshi_slow.mp3"
+ },
+ "sent:3:5": {
+  "slow": "hsk1s_03_05_gaoxing_slow.mp3"
+ },
+ "sent:3:6": {
+  "slow": "hsk1s_03_06_zhongguo_slow.mp3"
+ },
+ "sent:3:7": {
+  "slow": "hsk1s_03_07_ren_slow.mp3"
+ },
+ "sent:3:8": {
+  "slow": "hsk1s_03_08_na_slow.mp3"
+ },
+ "sent:3:9": {
+  "slow": "hsk1s_03_09_zhe_slow.mp3"
+ },
+ "sent:3:10": {
+  "slow": "hsk1s_03_10_na_slow.mp3"
+ },
+ "extra:3:1": {
+  "slow": "hsk1x_03_01_slow.mp3",
+  "normal": "hsk1x_03_01.mp3"
+ },
+ "extra:3:2": {
+  "slow": "hsk1x_03_02_slow.mp3",
+  "normal": "hsk1x_03_02.mp3"
+ },
+ "extra:3:3": {
+  "slow": "hsk1x_03_03_slow.mp3",
+  "normal": "hsk1x_03_03.mp3"
+ },
+ "extra:3:4": {
+  "slow": "hsk1x_03_04_slow.mp3",
+  "normal": "hsk1x_03_04.mp3"
+ },
+ "extra:3:5": {
+  "slow": "hsk1x_03_05_slow.mp3",
+  "normal": "hsk1x_03_05.mp3"
+ },
+ "dlg:3:1:q": {
+  "slow": "hsk1d_03_01_q_slow.mp3",
+  "normal": "hsk1d_03_01_q.mp3"
+ },
+ "dlg:3:1:a": {
+  "slow": "hsk1d_03_01_a_slow.mp3",
+  "normal": "hsk1d_03_01_a.mp3"
+ },
+ "dlg:3:2:q": {
+  "slow": "hsk1d_03_02_q_slow.mp3",
+  "normal": "hsk1d_03_02_q.mp3"
+ },
+ "dlg:3:2:a": {
+  "slow": "hsk1d_03_02_a_slow.mp3",
+  "normal": "hsk1d_03_02_a.mp3"
+ },
+ "dlg:3:3:q": {
+  "slow": "hsk1d_03_03_q_slow.mp3",
+  "normal": "hsk1d_03_03_q.mp3"
+ },
+ "dlg:3:3:a": {
+  "slow": "hsk1d_03_03_a_slow.mp3",
+  "normal": "hsk1d_03_03_a.mp3"
+ },
+ "sent:4:1": {
+  "slow": "hsk1s_04_01_de_slow.mp3"
+ },
+ "sent:4:2": {
+  "slow": "hsk1s_04_02_hanyu_slow.mp3"
+ },
+ "sent:4:3": {
+  "slow": "hsk1s_04_03_shei_slow.mp3"
+ },
+ "sent:4:4": {
+  "slow": "hsk1s_04_04_pengyou_slow.mp3"
+ },
+ "sent:4:5": {
+  "slow": "hsk1s_04_05_tongxue_slow.mp3"
+ },
+ "sent:4:6": {
+  "slow": "hsk1s_04_06_dou_slow.mp3"
+ },
+ "sent:4:7": {
+  "slow": "hsk1s_04_07_ye_slow.mp3"
+ },
+ "sent:4:8": {
+  "slow": "hsk1s_04_08_he_slow.mp3"
+ },
+ "sent:4:9": {
+  "slow": "hsk1s_04_09_xuexi_slow.mp3"
+ },
+ "sent:4:10": {
+  "slow": "hsk1s_04_10_shu_slow.mp3"
+ },
+ "extra:4:1": {
+  "slow": "hsk1x_04_01_slow.mp3",
+  "normal": "hsk1x_04_01.mp3"
+ },
+ "extra:4:2": {
+  "slow": "hsk1x_04_02_slow.mp3",
+  "normal": "hsk1x_04_02.mp3"
+ },
+ "extra:4:3": {
+  "slow": "hsk1x_04_03_slow.mp3",
+  "normal": "hsk1x_04_03.mp3"
+ },
+ "extra:4:4": {
+  "slow": "hsk1x_04_04_slow.mp3",
+  "normal": "hsk1x_04_04.mp3"
+ },
+ "extra:4:5": {
+  "slow": "hsk1x_04_05_slow.mp3",
+  "normal": "hsk1x_04_05.mp3"
+ },
+ "dlg:4:1:q": {
+  "slow": "hsk1d_04_01_q_slow.mp3",
+  "normal": "hsk1d_04_01_q.mp3"
+ },
+ "dlg:4:1:a": {
+  "slow": "hsk1d_04_01_a_slow.mp3",
+  "normal": "hsk1d_04_01_a.mp3"
+ },
+ "dlg:4:2:q": {
+  "slow": "hsk1d_04_02_q_slow.mp3",
+  "normal": "hsk1d_04_02_q.mp3"
+ },
+ "dlg:4:2:a": {
+  "slow": "hsk1d_04_02_a_slow.mp3",
+  "normal": "hsk1d_04_02_a.mp3"
+ },
+ "dlg:4:3:q": {
+  "slow": "hsk1d_04_03_q_slow.mp3",
+  "normal": "hsk1d_04_03_q.mp3"
+ },
+ "dlg:4:3:a": {
+  "slow": "hsk1d_04_03_a_slow.mp3",
+  "normal": "hsk1d_04_03_a.mp3"
+ },
+ "sent:5:1": {
+  "slow": "hsk1s_05_01_jintian_slow.mp3"
+ },
+ "sent:5:2": {
+  "slow": "hsk1s_05_02_jia_slow.mp3"
+ },
+ "sent:5:3": {
+  "slow": "hsk1s_05_03_baba_slow.mp3"
+ },
+ "sent:5:4": {
+  "slow": "hsk1s_05_04_mama_slow.mp3"
+ },
+ "sent:5:5": {
+  "slow": "hsk1s_05_05_erzi_slow.mp3"
+ },
+ "sent:5:6": {
+  "slow": "hsk1s_05_06_nuer_slow.mp3"
+ },
+ "sent:5:7": {
+  "slow": "hsk1s_05_07_you_slow.mp3"
+ },
+ "sent:5:8": {
+  "slow": "hsk1s_05_08_meiyou_slow.mp3"
+ },
+ "sent:5:9": {
+  "slow": "hsk1s_05_09_ji_slow.mp3"
+ },
+ "sent:5:10": {
+  "slow": "hsk1s_05_10_ge_slow.mp3"
+ },
+ "sent:5:11": {
+  "slow": "hsk1s_05_11_sui_slow.mp3"
+ },
+ "sent:5:12": {
+  "slow": "hsk1s_05_12_nian_slow.mp3"
+ },
+ "sent:5:13": {
+  "slow": "hsk1s_05_13_gou_slow.mp3"
+ },
+ "sent:5:14": {
+  "slow": "hsk1s_05_14_mao_slow.mp3"
+ },
+ "sent:5:15": {
+  "slow": "hsk1s_05_15_da_slow.mp3"
+ },
+ "sent:5:16": {
+  "slow": "hsk1s_05_16_xiao_slow.mp3"
+ },
+ "extra:5:1": {
+  "slow": "hsk1x_05_01_slow.mp3",
+  "normal": "hsk1x_05_01.mp3"
+ },
+ "extra:5:2": {
+  "slow": "hsk1x_05_02_slow.mp3",
+  "normal": "hsk1x_05_02.mp3"
+ },
+ "extra:5:3": {
+  "slow": "hsk1x_05_03_slow.mp3",
+  "normal": "hsk1x_05_03.mp3"
+ },
+ "extra:5:4": {
+  "slow": "hsk1x_05_04_slow.mp3",
+  "normal": "hsk1x_05_04.mp3"
+ },
+ "extra:5:5": {
+  "slow": "hsk1x_05_05_slow.mp3",
+  "normal": "hsk1x_05_05.mp3"
+ },
+ "dlg:5:1:q": {
+  "slow": "hsk1d_05_01_q_slow.mp3",
+  "normal": "hsk1d_05_01_q.mp3"
+ },
+ "dlg:5:1:a": {
+  "slow": "hsk1d_05_01_a_slow.mp3",
+  "normal": "hsk1d_05_01_a.mp3"
+ },
+ "dlg:5:2:q": {
+  "slow": "hsk1d_05_02_q_slow.mp3",
+  "normal": "hsk1d_05_02_q.mp3"
+ },
+ "dlg:5:2:a": {
+  "slow": "hsk1d_05_02_a_slow.mp3",
+  "normal": "hsk1d_05_02_a.mp3"
+ },
+ "dlg:5:3:q": {
+  "slow": "hsk1d_05_03_q_slow.mp3",
+  "normal": "hsk1d_05_03_q.mp3"
+ },
+ "dlg:5:3:a": {
+  "slow": "hsk1d_05_03_a_slow.mp3",
+  "normal": "hsk1d_05_03_a.mp3"
+ },
+ "sent:6:1": {
+  "slow": "hsk1s_06_01_hui_slow.mp3"
+ },
+ "sent:6:2": {
+  "slow": "hsk1s_06_02_shuo_slow.mp3"
+ },
+ "sent:6:3": {
+  "slow": "hsk1s_06_03_xie_slow.mp3"
+ },
+ "sent:6:4": {
+  "slow": "hsk1s_06_04_du_slow.mp3"
+ },
+ "sent:6:5": {
+  "slow": "hsk1s_06_05_kan_slow.mp3"
+ },
+ "sent:6:6": {
+  "slow": "hsk1s_06_06_ting_slow.mp3"
+ },
+ "sent:6:7": {
+  "slow": "hsk1s_06_07_zi_slow.mp3"
+ },
+ "sent:6:8": {
+  "slow": "hsk1s_06_08_yidianr_slow.mp3"
+ },
+ "sent:6:9": {
+  "slow": "hsk1s_06_09_dianshi_slow.mp3"
+ },
+ "sent:6:10": {
+  "slow": "hsk1s_06_10_dianying_slow.mp3"
+ },
+ "extra:6:1": {
+  "slow": "hsk1x_06_01_slow.mp3",
+  "normal": "hsk1x_06_01.mp3"
+ },
+ "extra:6:2": {
+  "slow": "hsk1x_06_02_slow.mp3",
+  "normal": "hsk1x_06_02.mp3"
+ },
+ "extra:6:3": {
+  "slow": "hsk1x_06_03_slow.mp3",
+  "normal": "hsk1x_06_03.mp3"
+ },
+ "extra:6:4": {
+  "slow": "hsk1x_06_04_slow.mp3",
+  "normal": "hsk1x_06_04.mp3"
+ },
+ "extra:6:5": {
+  "slow": "hsk1x_06_05_slow.mp3",
+  "normal": "hsk1x_06_05.mp3"
+ },
+ "dlg:6:1:q": {
+  "slow": "hsk1d_06_01_q_slow.mp3",
+  "normal": "hsk1d_06_01_q.mp3"
+ },
+ "dlg:6:1:a": {
+  "slow": "hsk1d_06_01_a_slow.mp3",
+  "normal": "hsk1d_06_01_a.mp3"
+ },
+ "dlg:6:2:q": {
+  "slow": "hsk1d_06_02_q_slow.mp3",
+  "normal": "hsk1d_06_02_q.mp3"
+ },
+ "dlg:6:2:a": {
+  "slow": "hsk1d_06_02_a_slow.mp3",
+  "normal": "hsk1d_06_02_a.mp3"
+ },
+ "dlg:6:3:q": {
+  "slow": "hsk1d_06_03_q_slow.mp3",
+  "normal": "hsk1d_06_03_q.mp3"
+ },
+ "dlg:6:3:a": {
+  "slow": "hsk1d_06_03_a_slow.mp3",
+  "normal": "hsk1d_06_03_a.mp3"
+ },
+ "sent:7:1": {
+  "slow": "hsk1s_07_01_zuotian_slow.mp3"
+ },
+ "sent:7:2": {
+  "slow": "hsk1s_07_02_yue_slow.mp3"
+ },
+ "sent:7:3": {
+  "slow": "hsk1s_07_03_hao_slow.mp3"
+ },
+ "sent:7:4": {
+  "slow": "hsk1s_07_04_xingqi_slow.mp3"
+ },
+ "sent:7:5": {
+  "slow": "hsk1s_07_05_qu_slow.mp3"
+ },
+ "sent:7:6": {
+  "slow": "hsk1s_07_06_shangwu_slow.mp3"
+ },
+ "sent:7:7": {
+  "slow": "hsk1s_07_07_zhongwu_slow.mp3"
+ },
+ "sent:7:8": {
+  "slow": "hsk1s_07_08_xiawu_slow.mp3"
+ },
+ "sent:7:9": {
+  "slow": "hsk1s_07_09_xuexiao_slow.mp3"
+ },
+ "extra:7:1": {
+  "slow": "hsk1x_07_01_slow.mp3",
+  "normal": "hsk1x_07_01.mp3"
+ },
+ "extra:7:2": {
+  "slow": "hsk1x_07_02_slow.mp3",
+  "normal": "hsk1x_07_02.mp3"
+ },
+ "extra:7:3": {
+  "slow": "hsk1x_07_03_slow.mp3",
+  "normal": "hsk1x_07_03.mp3"
+ },
+ "extra:7:4": {
+  "slow": "hsk1x_07_04_slow.mp3",
+  "normal": "hsk1x_07_04.mp3"
+ },
+ "extra:7:5": {
+  "slow": "hsk1x_07_05_slow.mp3",
+  "normal": "hsk1x_07_05.mp3"
+ },
+ "dlg:7:1:q": {
+  "slow": "hsk1d_07_01_q_slow.mp3",
+  "normal": "hsk1d_07_01_q.mp3"
+ },
+ "dlg:7:1:a": {
+  "slow": "hsk1d_07_01_a_slow.mp3",
+  "normal": "hsk1d_07_01_a.mp3"
+ },
+ "dlg:7:2:q": {
+  "slow": "hsk1d_07_02_q_slow.mp3",
+  "normal": "hsk1d_07_02_q.mp3"
+ },
+ "dlg:7:2:a": {
+  "slow": "hsk1d_07_02_a_slow.mp3",
+  "normal": "hsk1d_07_02_a.mp3"
+ },
+ "dlg:7:3:q": {
+  "slow": "hsk1d_07_03_q_slow.mp3",
+  "normal": "hsk1d_07_03_q.mp3"
+ },
+ "dlg:7:3:a": {
+  "slow": "hsk1d_07_03_a_slow.mp3",
+  "normal": "hsk1d_07_03_a.mp3"
+ },
+ "sent:8:1": {
+  "slow": "hsk1s_08_01_xiang_slow.mp3"
+ },
+ "sent:8:2": {
+  "slow": "hsk1s_08_02_he_slow.mp3"
+ },
+ "sent:8:3": {
+  "slow": "hsk1s_08_03_chi_slow.mp3"
+ },
+ "sent:8:4": {
+  "slow": "hsk1s_08_04_cha_slow.mp3"
+ },
+ "sent:8:5": {
+  "slow": "hsk1s_08_05_shui_slow.mp3"
+ },
+ "sent:8:6": {
+  "slow": "hsk1s_08_06_mifan_slow.mp3"
+ },
+ "sent:8:7": {
+  "slow": "hsk1s_08_07_cai_slow.mp3"
+ },
+ "sent:8:8": {
+  "slow": "hsk1s_08_08_pingguo_slow.mp3"
+ },
+ "sent:8:9": {
+  "slow": "hsk1s_08_09_shuiguo_slow.mp3"
+ },
+ "sent:8:10": {
+  "slow": "hsk1s_08_10_beizi_slow.mp3"
+ },
+ "extra:8:1": {
+  "slow": "hsk1x_08_01_slow.mp3",
+  "normal": "hsk1x_08_01.mp3"
+ },
+ "extra:8:2": {
+  "slow": "hsk1x_08_02_slow.mp3",
+  "normal": "hsk1x_08_02.mp3"
+ },
+ "extra:8:3": {
+  "slow": "hsk1x_08_03_slow.mp3",
+  "normal": "hsk1x_08_03.mp3"
+ },
+ "extra:8:4": {
+  "slow": "hsk1x_08_04_slow.mp3",
+  "normal": "hsk1x_08_04.mp3"
+ },
+ "extra:8:5": {
+  "slow": "hsk1x_08_05_slow.mp3",
+  "normal": "hsk1x_08_05.mp3"
+ },
+ "dlg:8:1:q": {
+  "slow": "hsk1d_08_01_q_slow.mp3",
+  "normal": "hsk1d_08_01_q.mp3"
+ },
+ "dlg:8:1:a": {
+  "slow": "hsk1d_08_01_a_slow.mp3",
+  "normal": "hsk1d_08_01_a.mp3"
+ },
+ "dlg:8:2:q": {
+  "slow": "hsk1d_08_02_q_slow.mp3",
+  "normal": "hsk1d_08_02_q.mp3"
+ },
+ "dlg:8:2:a": {
+  "slow": "hsk1d_08_02_a_slow.mp3",
+  "normal": "hsk1d_08_02_a.mp3"
+ },
+ "dlg:8:3:q": {
+  "slow": "hsk1d_08_03_q_slow.mp3",
+  "normal": "hsk1d_08_03_q.mp3"
+ },
+ "dlg:8:3:a": {
+  "slow": "hsk1d_08_03_a_slow.mp3",
+  "normal": "hsk1d_08_03_a.mp3"
+ },
+ "sent:9:1": {
+  "slow": "hsk1s_09_01_zai_slow.mp3"
+ },
+ "sent:9:2": {
+  "slow": "hsk1s_09_02_nar_slow.mp3"
+ },
+ "sent:9:3": {
+  "slow": "hsk1s_09_03_gongzuo_slow.mp3"
+ },
+ "sent:9:4": {
+  "slow": "hsk1s_09_04_yisheng_slow.mp3"
+ },
+ "sent:9:5": {
+  "slow": "hsk1s_09_05_yiyuan_slow.mp3"
+ },
+ "sent:9:6": {
+  "slow": "hsk1s_09_06_shangdian_slow.mp3"
+ },
+ "sent:9:7": {
+  "slow": "hsk1s_09_07_fandian_slow.mp3"
+ },
+ "sent:9:8": {
+  "slow": "hsk1s_09_08_ne_slow.mp3"
+ },
+ "extra:9:1": {
+  "slow": "hsk1x_09_01_slow.mp3",
+  "normal": "hsk1x_09_01.mp3"
+ },
+ "extra:9:2": {
+  "slow": "hsk1x_09_02_slow.mp3",
+  "normal": "hsk1x_09_02.mp3"
+ },
+ "extra:9:3": {
+  "slow": "hsk1x_09_03_slow.mp3",
+  "normal": "hsk1x_09_03.mp3"
+ },
+ "extra:9:4": {
+  "slow": "hsk1x_09_04_slow.mp3",
+  "normal": "hsk1x_09_04.mp3"
+ },
+ "extra:9:5": {
+  "slow": "hsk1x_09_05_slow.mp3",
+  "normal": "hsk1x_09_05.mp3"
+ },
+ "dlg:9:1:q": {
+  "slow": "hsk1d_09_01_q_slow.mp3",
+  "normal": "hsk1d_09_01_q.mp3"
+ },
+ "dlg:9:1:a": {
+  "slow": "hsk1d_09_01_a_slow.mp3",
+  "normal": "hsk1d_09_01_a.mp3"
+ },
+ "dlg:9:2:q": {
+  "slow": "hsk1d_09_02_q_slow.mp3",
+  "normal": "hsk1d_09_02_q.mp3"
+ },
+ "dlg:9:2:a": {
+  "slow": "hsk1d_09_02_a_slow.mp3",
+  "normal": "hsk1d_09_02_a.mp3"
+ },
+ "dlg:9:3:q": {
+  "slow": "hsk1d_09_03_q_slow.mp3",
+  "normal": "hsk1d_09_03_q.mp3"
+ },
+ "dlg:9:3:a": {
+  "slow": "hsk1d_09_03_a_slow.mp3",
+  "normal": "hsk1d_09_03_a.mp3"
+ },
+ "sent:10:1": {
+  "slow": "hsk1s_10_01_neng_slow.mp3"
+ },
+ "sent:10:2": {
+  "slow": "hsk1s_10_02_zuo_slow.mp3"
+ },
+ "sent:10:3": {
+  "slow": "hsk1s_10_03_qing_slow.mp3"
+ },
+ "sent:10:4": {
+  "slow": "hsk1s_10_04_li_slow.mp3"
+ },
+ "sent:10:5": {
+  "slow": "hsk1s_10_05_qianmian_slow.mp3"
+ },
+ "sent:10:6": {
+  "slow": "hsk1s_10_06_houmian_slow.mp3"
+ },
+ "sent:10:7": {
+  "slow": "hsk1s_10_07_shang_slow.mp3"
+ },
+ "sent:10:8": {
+  "slow": "hsk1s_10_08_xia_slow.mp3"
+ },
+ "sent:10:9": {
+  "slow": "hsk1s_10_09_zhuozi_slow.mp3"
+ },
+ "sent:10:10": {
+  "slow": "hsk1s_10_10_yizi_slow.mp3"
+ },
+ "sent:10:11": {
+  "slow": "hsk1s_10_11_dongxi_slow.mp3"
+ },
+ "extra:10:1": {
+  "slow": "hsk1x_10_01_slow.mp3",
+  "normal": "hsk1x_10_01.mp3"
+ },
+ "extra:10:2": {
+  "slow": "hsk1x_10_02_slow.mp3",
+  "normal": "hsk1x_10_02.mp3"
+ },
+ "extra:10:3": {
+  "slow": "hsk1x_10_03_slow.mp3",
+  "normal": "hsk1x_10_03.mp3"
+ },
+ "extra:10:4": {
+  "slow": "hsk1x_10_04_slow.mp3",
+  "normal": "hsk1x_10_04.mp3"
+ },
+ "extra:10:5": {
+  "slow": "hsk1x_10_05_slow.mp3",
+  "normal": "hsk1x_10_05.mp3"
+ },
+ "dlg:10:1:q": {
+  "slow": "hsk1d_10_01_q_slow.mp3",
+  "normal": "hsk1d_10_01_q.mp3"
+ },
+ "dlg:10:1:a": {
+  "slow": "hsk1d_10_01_a_slow.mp3",
+  "normal": "hsk1d_10_01_a.mp3"
+ },
+ "dlg:10:2:q": {
+  "slow": "hsk1d_10_02_q_slow.mp3",
+  "normal": "hsk1d_10_02_q.mp3"
+ },
+ "dlg:10:2:a": {
+  "slow": "hsk1d_10_02_a_slow.mp3",
+  "normal": "hsk1d_10_02_a.mp3"
+ },
+ "dlg:10:3:q": {
+  "slow": "hsk1d_10_03_q_slow.mp3",
+  "normal": "hsk1d_10_03_q.mp3"
+ },
+ "dlg:10:3:a": {
+  "slow": "hsk1d_10_03_a_slow.mp3",
+  "normal": "hsk1d_10_03_a.mp3"
+ },
+ "sent:11:1": {
+  "slow": "hsk1s_11_01_xianzai_slow.mp3"
+ },
+ "sent:11:2": {
+  "slow": "hsk1s_11_02_dian_slow.mp3"
+ },
+ "sent:11:3": {
+  "slow": "hsk1s_11_03_fenzhong_slow.mp3"
+ },
+ "sent:11:4": {
+  "slow": "hsk1s_11_04_shuijiao_slow.mp3"
+ },
+ "sent:11:5": {
+  "slow": "hsk1s_11_05_dadianhua_slow.mp3"
+ },
+ "sent:11:6": {
+  "slow": "hsk1s_11_06_wei_slow.mp3"
+ },
+ "sent:11:7": {
+  "slow": "hsk1s_11_07_shihou_slow.mp3"
+ },
+ "sent:11:8": {
+  "slow": "hsk1s_11_08_liang_slow.mp3"
+ },
+ "extra:11:1": {
+  "slow": "hsk1x_11_01_slow.mp3",
+  "normal": "hsk1x_11_01.mp3"
+ },
+ "extra:11:2": {
+  "slow": "hsk1x_11_02_slow.mp3",
+  "normal": "hsk1x_11_02.mp3"
+ },
+ "extra:11:3": {
+  "slow": "hsk1x_11_03_slow.mp3",
+  "normal": "hsk1x_11_03.mp3"
+ },
+ "extra:11:4": {
+  "slow": "hsk1x_11_04_slow.mp3",
+  "normal": "hsk1x_11_04.mp3"
+ },
+ "extra:11:5": {
+  "slow": "hsk1x_11_05_slow.mp3",
+  "normal": "hsk1x_11_05.mp3"
+ },
+ "dlg:11:1:q": {
+  "slow": "hsk1d_11_01_q_slow.mp3",
+  "normal": "hsk1d_11_01_q.mp3"
+ },
+ "dlg:11:1:a": {
+  "slow": "hsk1d_11_01_a_slow.mp3",
+  "normal": "hsk1d_11_01_a.mp3"
+ },
+ "dlg:11:2:q": {
+  "slow": "hsk1d_11_02_q_slow.mp3",
+  "normal": "hsk1d_11_02_q.mp3"
+ },
+ "dlg:11:2:a": {
+  "slow": "hsk1d_11_02_a_slow.mp3",
+  "normal": "hsk1d_11_02_a.mp3"
+ },
+ "dlg:11:3:q": {
+  "slow": "hsk1d_11_03_q_slow.mp3",
+  "normal": "hsk1d_11_03_q.mp3"
+ },
+ "dlg:11:3:a": {
+  "slow": "hsk1d_11_03_a_slow.mp3",
+  "normal": "hsk1d_11_03_a.mp3"
+ },
+ "sent:12:1": {
+  "slow": "hsk1s_12_01_tianqi_slow.mp3"
+ },
+ "sent:12:2": {
+  "slow": "hsk1s_12_02_zenmeyang_slow.mp3"
+ },
+ "sent:12:3": {
+  "slow": "hsk1s_12_03_leng_slow.mp3"
+ },
+ "sent:12:4": {
+  "slow": "hsk1s_12_04_re_slow.mp3"
+ },
+ "sent:12:5": {
+  "slow": "hsk1s_12_05_xiayu_slow.mp3"
+ },
+ "sent:12:6": {
+  "slow": "hsk1s_12_06_zenme_slow.mp3"
+ },
+ "sent:12:7": {
+  "slow": "hsk1s_12_07_tai_slow.mp3"
+ },
+ "sent:12:8": {
+  "slow": "hsk1s_12_08_le_slow.mp3"
+ },
+ "sent:12:9": {
+  "slow": "hsk1s_12_09_xihuan_slow.mp3"
+ },
+ "extra:12:1": {
+  "slow": "hsk1x_12_01_slow.mp3",
+  "normal": "hsk1x_12_01.mp3"
+ },
+ "extra:12:2": {
+  "slow": "hsk1x_12_02_slow.mp3",
+  "normal": "hsk1x_12_02.mp3"
+ },
+ "extra:12:3": {
+  "slow": "hsk1x_12_03_slow.mp3",
+  "normal": "hsk1x_12_03.mp3"
+ },
+ "extra:12:4": {
+  "slow": "hsk1x_12_04_slow.mp3",
+  "normal": "hsk1x_12_04.mp3"
+ },
+ "extra:12:5": {
+  "slow": "hsk1x_12_05_slow.mp3",
+  "normal": "hsk1x_12_05.mp3"
+ },
+ "dlg:12:1:q": {
+  "slow": "hsk1d_12_01_q_slow.mp3",
+  "normal": "hsk1d_12_01_q.mp3"
+ },
+ "dlg:12:1:a": {
+  "slow": "hsk1d_12_01_a_slow.mp3",
+  "normal": "hsk1d_12_01_a.mp3"
+ },
+ "dlg:12:2:q": {
+  "slow": "hsk1d_12_02_q_slow.mp3",
+  "normal": "hsk1d_12_02_q.mp3"
+ },
+ "dlg:12:2:a": {
+  "slow": "hsk1d_12_02_a_slow.mp3",
+  "normal": "hsk1d_12_02_a.mp3"
+ },
+ "dlg:12:3:q": {
+  "slow": "hsk1d_12_03_q_slow.mp3",
+  "normal": "hsk1d_12_03_q.mp3"
+ },
+ "dlg:12:3:a": {
+  "slow": "hsk1d_12_03_a_slow.mp3",
+  "normal": "hsk1d_12_03_a.mp3"
+ },
+ "sent:13:1": {
+  "slow": "hsk1s_13_01_zuo_slow.mp3"
+ },
+ "sent:13:2": {
+  "slow": "hsk1s_13_02_kanjian_slow.mp3"
+ },
+ "sent:13:3": {
+  "slow": "hsk1s_13_03_ai_slow.mp3"
+ },
+ "sent:13:4": {
+  "slow": "hsk1s_13_04_xiansheng_slow.mp3"
+ },
+ "sent:13:5": {
+  "slow": "hsk1s_13_05_xiaojie_slow.mp3"
+ },
+ "sent:13:6": {
+  "slow": "hsk1s_13_06_diannao_slow.mp3"
+ },
+ "sent:13:7": {
+  "slow": "hsk1s_13_07_kai_slow.mp3"
+ },
+ "sent:13:8": {
+  "slow": "hsk1s_13_08_ben_slow.mp3"
+ },
+ "extra:13:1": {
+  "slow": "hsk1x_13_01_slow.mp3",
+  "normal": "hsk1x_13_01.mp3"
+ },
+ "extra:13:2": {
+  "slow": "hsk1x_13_02_slow.mp3",
+  "normal": "hsk1x_13_02.mp3"
+ },
+ "extra:13:3": {
+  "slow": "hsk1x_13_03_slow.mp3",
+  "normal": "hsk1x_13_03.mp3"
+ },
+ "extra:13:4": {
+  "slow": "hsk1x_13_04_slow.mp3",
+  "normal": "hsk1x_13_04.mp3"
+ },
+ "extra:13:5": {
+  "slow": "hsk1x_13_05_slow.mp3",
+  "normal": "hsk1x_13_05.mp3"
+ },
+ "dlg:13:1:q": {
+  "slow": "hsk1d_13_01_q_slow.mp3",
+  "normal": "hsk1d_13_01_q.mp3"
+ },
+ "dlg:13:1:a": {
+  "slow": "hsk1d_13_01_a_slow.mp3",
+  "normal": "hsk1d_13_01_a.mp3"
+ },
+ "dlg:13:2:q": {
+  "slow": "hsk1d_13_02_q_slow.mp3",
+  "normal": "hsk1d_13_02_q.mp3"
+ },
+ "dlg:13:2:a": {
+  "slow": "hsk1d_13_02_a_slow.mp3",
+  "normal": "hsk1d_13_02_a.mp3"
+ },
+ "dlg:13:3:q": {
+  "slow": "hsk1d_13_03_q_slow.mp3",
+  "normal": "hsk1d_13_03_q.mp3"
+ },
+ "dlg:13:3:a": {
+  "slow": "hsk1d_13_03_a_slow.mp3",
+  "normal": "hsk1d_13_03_a.mp3"
+ },
+ "sent:14:1": {
+  "slow": "hsk1s_14_01_mai_slow.mp3"
+ },
+ "sent:14:2": {
+  "slow": "hsk1s_14_02_yifu_slow.mp3"
+ },
+ "sent:14:3": {
+  "slow": "hsk1s_14_03_qian_slow.mp3"
+ },
+ "sent:14:4": {
+  "slow": "hsk1s_14_04_kuai_slow.mp3"
+ },
+ "sent:14:5": {
+  "slow": "hsk1s_14_05_duoshao_slow.mp3"
+ },
+ "sent:14:6": {
+  "slow": "hsk1s_14_06_xie_slow.mp3"
+ },
+ "sent:14:7": {
+  "slow": "hsk1s_14_07_shao_slow.mp3"
+ },
+ "sent:14:8": {
+  "slow": "hsk1s_14_08_duo_slow.mp3"
+ },
+ "sent:14:9": {
+  "slow": "hsk1s_14_09_piaoliang_slow.mp3"
+ },
+ "extra:14:1": {
+  "slow": "hsk1x_14_01_slow.mp3",
+  "normal": "hsk1x_14_01.mp3"
+ },
+ "extra:14:2": {
+  "slow": "hsk1x_14_02_slow.mp3",
+  "normal": "hsk1x_14_02.mp3"
+ },
+ "extra:14:3": {
+  "slow": "hsk1x_14_03_slow.mp3",
+  "normal": "hsk1x_14_03.mp3"
+ },
+ "extra:14:4": {
+  "slow": "hsk1x_14_04_slow.mp3",
+  "normal": "hsk1x_14_04.mp3"
+ },
+ "extra:14:5": {
+  "slow": "hsk1x_14_05_slow.mp3",
+  "normal": "hsk1x_14_05.mp3"
+ },
+ "dlg:14:1:q": {
+  "slow": "hsk1d_14_01_q_slow.mp3",
+  "normal": "hsk1d_14_01_q.mp3"
+ },
+ "dlg:14:1:a": {
+  "slow": "hsk1d_14_01_a_slow.mp3",
+  "normal": "hsk1d_14_01_a.mp3"
+ },
+ "dlg:14:2:q": {
+  "slow": "hsk1d_14_02_q_slow.mp3",
+  "normal": "hsk1d_14_02_q.mp3"
+ },
+ "dlg:14:2:a": {
+  "slow": "hsk1d_14_02_a_slow.mp3",
+  "normal": "hsk1d_14_02_a.mp3"
+ },
+ "dlg:14:3:q": {
+  "slow": "hsk1d_14_03_q_slow.mp3",
+  "normal": "hsk1d_14_03_q.mp3"
+ },
+ "dlg:14:3:a": {
+  "slow": "hsk1d_14_03_a_slow.mp3",
+  "normal": "hsk1d_14_03_a.mp3"
+ },
+ "sent:15:1": {
+  "slow": "hsk1s_15_01_feiji_slow.mp3"
+ },
+ "sent:15:2": {
+  "slow": "hsk1s_15_02_chuzuche_slow.mp3"
+ },
+ "sent:15:3": {
+  "slow": "hsk1s_15_03_huochezhan_slow.mp3"
+ },
+ "sent:15:4": {
+  "slow": "hsk1s_15_04_hui_slow.mp3"
+ },
+ "sent:15:5": {
+  "slow": "hsk1s_15_05_lai_slow.mp3"
+ },
+ "sent:15:6": {
+  "slow": "hsk1s_15_06_beijing_slow.mp3"
+ },
+ "sent:15:7": {
+  "slow": "hsk1s_15_07_zhu_slow.mp3"
+ },
+ "extra:15:1": {
+  "slow": "hsk1x_15_01_slow.mp3",
+  "normal": "hsk1x_15_01.mp3"
+ },
+ "extra:15:2": {
+  "slow": "hsk1x_15_02_slow.mp3",
+  "normal": "hsk1x_15_02.mp3"
+ },
+ "extra:15:3": {
+  "slow": "hsk1x_15_03_slow.mp3",
+  "normal": "hsk1x_15_03.mp3"
+ },
+ "extra:15:4": {
+  "slow": "hsk1x_15_04_slow.mp3",
+  "normal": "hsk1x_15_04.mp3"
+ },
+ "extra:15:5": {
+  "slow": "hsk1x_15_05_slow.mp3",
+  "normal": "hsk1x_15_05.mp3"
+ },
+ "dlg:15:1:q": {
+  "slow": "hsk1d_15_01_q_slow.mp3",
+  "normal": "hsk1d_15_01_q.mp3"
+ },
+ "dlg:15:1:a": {
+  "slow": "hsk1d_15_01_a_slow.mp3",
+  "normal": "hsk1d_15_01_a.mp3"
+ },
+ "dlg:15:2:q": {
+  "slow": "hsk1d_15_02_q_slow.mp3",
+  "normal": "hsk1d_15_02_q.mp3"
+ },
+ "dlg:15:2:a": {
+  "slow": "hsk1d_15_02_a_slow.mp3",
+  "normal": "hsk1d_15_02_a.mp3"
+ },
+ "dlg:15:3:q": {
+  "slow": "hsk1d_15_03_q_slow.mp3",
+  "normal": "hsk1d_15_03_q.mp3"
+ },
+ "dlg:15:3:a": {
+  "slow": "hsk1d_15_03_a_slow.mp3",
+  "normal": "hsk1d_15_03_a.mp3"
+ }
+}
