@@ -64,7 +64,7 @@ model = genanki.Model(
 )
 
 
-def build() -> None:
+def build():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     guids = json.loads(GUIDS_FILE.read_text(encoding="utf-8"))["tone_pairs"]
     rows = [
@@ -101,6 +101,7 @@ def build() -> None:
 
     genanki.Package(deck, media_files=sorted(media)).write_to_file(str(OUT))
     print(f"TonePairs: {len(rows)} notes x 2 cards, {len(media)} media -> {OUT.name} ({OUT.stat().st_size/1e6:.1f} MB)")
+    return [deck], media
 
 
 if __name__ == "__main__":

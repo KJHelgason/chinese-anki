@@ -95,6 +95,7 @@ def build() -> None:
 
     genanki.Package(deck, media_files=sorted(media)).write_to_file(str(OUT))
     print(f"ToneSyllables: {len(SETS)*4} notes, {len(media)} media -> {OUT.name} ({OUT.stat().st_size/1e6:.1f} MB)")
+    return [deck], media
 
 
 if __name__ == "__main__":

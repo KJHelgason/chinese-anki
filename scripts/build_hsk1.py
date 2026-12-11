@@ -241,6 +241,7 @@ def build() -> None:
         f"HSK1: {len(decks)} lessons | words {nw} (x2) | sentences {nw}+{nx} | dialogues {nd} "
         f"| cards {nw*2+nw+nx+nd} | media {len(media)} -> {OUT.name} ({OUT.stat().st_size/1e6:.1f} MB)"
     )
+    return decks, media
 
 
 if __name__ == "__main__":

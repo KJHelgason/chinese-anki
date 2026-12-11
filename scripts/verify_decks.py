@@ -110,13 +110,55 @@ def main() -> None:
             f"| media={len(info['media_files']):3} | double_audio={double_sounds} | {parity_msg}"
         )
 
+    # Also verify combined one-click Chinese_All.apkg
+    combined_path = DIST / "Chinese_All.apkg"
+    if not combined_path.exists():
+        errors.append(f"Missing combined deck: {combined_path}")
+    else:
+        cinfo = inspect_apkg(combined_path)
+        if cinfo["empty_media"]:
+            errors.append(f"Chinese_All.apkg: {len(cinfo['empty_media'])} empty media files")
+        if cinfo["guids"] != global_guids:
+            errors.append(
+                f"Chinese_All.apkg: GUID set mismatch ({len(cinfo['guids'])} vs {len(global_guids)})"
+            )
+        c_double = 0
+        c_missing = []
+        for guid, mid, flds in cinfo["notes"]:
+            for field in flds.split("\x1f"):
+                clips = re.findall(r"\[sound:([^\]]+)\]", field)
+                if len(clips) > 1:
+                    c_double += 1
+                for clip in clips:
+                    if clip not in cinfo["media_files"]:
+                        c_missing.append(clip)
+        if c_double:
+            errors.append(f"Chinese_All.apkg: {c_double} double-audio fields")
+        if c_missing:
+            errors.append(f"Chinese_All.apkg: {len(c_missing)} missing media refs")
+        # Confirm every original model/deck/GUID from the 3 upgraded decks is present inside Chinese_All.apkg
+        for uname in UPGRADED_DECKS:
+            oinfo = inspect_apkg(ORIG / uname)
+            for mid, flds in oinfo["models"].items():
+                if cinfo["models"].get(mid) != flds:
+                    errors.append(f"Chinese_All.apkg: model {mid} mismatch vs {uname}")
+            for did, dname in oinfo["decks"].items():
+                if cinfo["decks"].get(did) != dname:
+                    errors.append(f"Chinese_All.apkg: deck {did} mismatch vs {uname}")
+            if not oinfo["guids"].issubset(cinfo["guids"]):
+                errors.append(f"Chinese_All.apkg: missing legacy GUIDs from {uname}")
+        print(
+            f"OK  {'Chinese_All.apkg':30} | notes={len(cinfo['notes']):3} | cards={cinfo['cards']:4} "
+            f"| media={len(cinfo['media_files']):4} | double_audio={c_double} | 100% combined + legacy parity"
+        )
+
     if errors:
         print("\nVERIFICATION FAILED:")
         for e in errors:
             print("  -", e)
         raise SystemExit(1)
 
-    print(f"\nALL 5 DECKS VERIFIED CLEAN! Total unique notes: {len(global_guids)}")
+    print(f"\nALL 6 PACKAGES VERIFIED CLEAN! Total unique notes: {len(global_guids)}")
 
 
 if __name__ == "__main__":

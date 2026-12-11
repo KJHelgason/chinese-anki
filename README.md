@@ -14,27 +14,25 @@ Personal Mandarin Chinese Anki decks, source datasets, backed-up human audio rec
 
 ---
 
-## How to Import Safely into Anki (Preserving Review History)
+## How to Import Safely into Anki (One-Click Import, Preserving Review History)
+
+You can import **everything in one go** using `dist/Chinese_All.apkg` (or import individual `.apkg` files if you prefer).
 
 ### Step 1: Back up your Anki collection first (30 seconds)
 1. Open Anki Desktop and sync first (if you use AnkiWeb / AnkiMobile).
 2. Click **File → Create Backup** (or **File → Export → Anki Collection Package (.colpkg)** with media & scheduling included).
 
-### Step 2: Import the 3 upgraded decks (`TonePairs.apkg`, `ToneSyllables.apkg`, `HSK1.apkg`)
-Every existing note keeps its **exact original GUID, Note Type ID, field list, and Deck ID**, so Anki updates your existing cards in-place without resetting any scheduling or review history.
+### Step 2: Import `dist/Chinese_All.apkg` in one go
+Every existing note keeps its **exact original GUID, Note Type ID, field list, and Deck ID**, so Anki updates your existing 606 notes in-place (preserving 100% of your review history) and adds the 290 new HSK 2 + Conversational Bridge notes in the same import.
 
-For each of the 3 upgraded `.apkg` files in `dist/`:
-1. Click **File → Import…** and select the `.apkg` file.
-2. In Anki's import dialog, check these exact settings:
-   - **Updates → Update notes:** `Always` (updates the old double-audio fields and textbook sentences to the upgraded versions)
-   - **Updates → Update note types:** **Checked / ON** (updates card templates to audio-first listening with tap-to-peek Hanzi and removes back-side auto-replay)
-   - **Updates → Update deck configs:** Optional (leave OFF to keep your existing FSRS / daily limits)
+1. Click **File → Import…** and select `dist/Chinese_All.apkg`.
+2. In Anki's import dialog, set:
+   - **Updates → Update notes:** `Always` (updates the old double-audio fields & textbook sentences in-place)
+   - **Updates → Update note types:** **Checked / ON** (applies the audio-first + tap-to-peek templates and removes back-side auto-replay)
+   - **Updates → Update deck configs:** Leave **OFF** (keeps your existing FSRS / daily limits)
 3. Click **Import**.
-4. Verify the summary shows **Notes updated** (e.g., `80 updated` for TonePairs, `100 updated` for ToneSyllables, `426 updated` for HSK1) and **0 added / 0 duplicates**.
-
-### Step 3: Import the 2 new conversational bridge decks
-1. Import `dist/HSK2_Spoken.apkg` and `dist/Conversational_Mandarin.apkg` via **File → Import…** (default settings are fine — all notes are new and land cleanly under `Chinese::HSK 2 Spoken` and `Chinese::Conversational Bridge`).
-2. Sync to AnkiWeb / mobile, and optionally run **Tools → Check Media** later to clean up old unused duplicate audio files from your collection.
+4. Verify the summary shows **606 notes updated** (`TonePairs` 80 + `ToneSyllables` 100 + `HSK1` 426) and **290 notes added** (`HSK2_Spoken` 180 + `Conversational_Mandarin` 110).
+5. Sync to AnkiWeb / mobile, and optionally run **Tools → Check Media → Delete Unused** to clear old duplicate audio files.
 
 ### Suggested Starting Pace
 - Keep total Anki time around **15–20 min/day**.

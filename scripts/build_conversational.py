@@ -271,12 +271,14 @@ def build() -> None:
     if missing:
         raise SystemExit(f"Missing conversational media ({len(missing)}): {missing[:5]}")
 
-    genanki.Package([d_fillers, d_frames, d_dlgs], media_files=sorted(media)).write_to_file(str(OUT))
+    decks = [d_fillers, d_frames, d_dlgs]
+    genanki.Package(decks, media_files=sorted(media)).write_to_file(str(OUT))
     nf, ng, nd = len(FILLERS), len(FRAMES), len(WORKPLACE_DIALOGUES)
     print(
         f"Conversational_Mandarin: fillers {nf} (x2) | frames {ng} (x2) | dialogues {nd} "
         f"| cards {nf*2+ng*2+nd} | media {len(media)} -> {OUT.name} ({OUT.stat().st_size/1e6:.1f} MB)"
     )
+    return decks, media
 
 
 if __name__ == "__main__":
