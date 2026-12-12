@@ -21,6 +21,7 @@ from hsk1_data import LESSONS as HSK1_LESSONS  # noqa: E402
 from hsk1_extra import SENTENCES as HSK1_EXTRA, DIALOGUES as HSK1_DIALOGUES  # noqa: E402
 from hsk2_data import LESSONS as HSK2_LESSONS  # noqa: E402
 from hsk3_data import LESSONS as HSK3_LESSONS  # noqa: E402
+from bonus_words_data import GROUPS as BONUS_GROUPS  # noqa: E402
 from conversational_data import GROUPS as CONV_GROUPS  # noqa: E402
 
 MANIFEST_DIR = ROOT / "data" / "manifests"
@@ -106,7 +107,22 @@ def collect_jobs():
             jobs.append((hsk3_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
             k += 1
 
-    # 4. Spoken everyday words & phrases
+    # 4. Bonus / Extra words
+    bonus_dir = ROOT / "media" / "bonus"
+    bonus_dir.mkdir(parents=True, exist_ok=True)
+    bonus_m = {}
+    k = 0
+    for num, _, _, ws in BONUS_GROUPS:
+        for i, (hz, _py, _m, sent, _spy, _sen) in enumerate(ws, 1):
+            fw = f"bonus_w_{num:02}_{i:02}_{short_hash(hz)}.mp3"
+            fs = f"bonus_s_{num:02}_{i:02}_{short_hash(sent)}.mp3"
+            bonus_m[f"word:{num}:{i}"] = fw
+            bonus_m[f"sent:{num}:{i}"] = fs
+            jobs.append((bonus_dir, fw, clean_tts(hz), VOICES_ALL[k % len(VOICES_ALL)]))
+            jobs.append((bonus_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
+            k += 1
+
+    # 5. Spoken everyday words & phrases
     conv_dir = ROOT / "media" / "conversational"
     conv_dir.mkdir(parents=True, exist_ok=True)
     conv_m = {}
@@ -121,11 +137,11 @@ def collect_jobs():
             jobs.append((conv_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
             k += 1
 
-    return jobs, hsk1_m, hsk2_m, hsk3_m, conv_m
+    return jobs, hsk1_m, hsk2_m, hsk3_m, bonus_m, conv_m
 
 
 async def run(force: bool = False) -> None:
-    jobs, hsk1_m, hsk2_m, hsk3_m, conv_m = collect_jobs()
+    jobs, hsk1_m, hsk2_m, hsk3_m, bonus_m, conv_m = collect_jobs()
     todo = [j for j in jobs if force or not ((j[0] / j[1]).exists() and (j[0] / j[1]).stat().st_size > 100)]
     print(f"Total clips: {len(jobs)} | Generating: {len(todo)} | Cached: {len(jobs) - len(todo)}")
 
@@ -162,6 +178,9 @@ async def run(force: bool = False) -> None:
     )
     (MANIFEST_DIR / "hsk3-audio-manifest.json").write_text(
         json.dumps(hsk3_m, ensure_ascii=False, indent=1), encoding="utf-8"
+    )
+    (MANIFEST_DIR / "bonus-audio-manifest.json").write_text(
+        json.dumps(bonus_m, ensure_ascii=False, indent=1), encoding="utf-8"
     )
     (MANIFEST_DIR / "conversational-audio-manifest.json").write_text(
         json.dumps(conv_m, ensure_ascii=False, indent=1), encoding="utf-8"

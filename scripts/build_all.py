@@ -8,6 +8,7 @@ import build_tone_syllables
 import build_hsk1
 import build_hsk2
 import build_hsk3
+import build_bonus
 import build_conversational
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +26,7 @@ def main() -> None:
         build_hsk1,
         build_hsk2,
         build_hsk3,
+        build_bonus,
         build_conversational,
     ):
         decks, media = mod.build()

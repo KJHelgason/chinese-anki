@@ -23,6 +23,7 @@ ALL_DECKS = [
     "HSK1.apkg",
     "HSK2_Words.apkg",
     "HSK3_Words.apkg",
+    "Bonus_Words.apkg",
     "Conversational_Words.apkg",
 ]
 UPGRADED_DECKS = ["TonePairs.apkg", "ToneSyllables.apkg", "HSK1.apkg"]

@@ -6,12 +6,13 @@ Personal Mandarin Chinese Anki decks, source datasets, backed-up human audio rec
 
 | Deck | Type | Notes / Cards | Audio Source | Key Features |
 | :--- | :--- | :--- | :--- | :--- |
-| **`Chinese_All.apkg`** | **One-click bundle** | **1,116 notes / 1,859 cards** | Human + `edge-tts` | Contains all 6 decks below in a single `.apkg` import |
+| **`Chinese_All.apkg`** | **One-click bundle** | **1,161 notes / 1,949 cards** | Human + `edge-tts` | Contains all 7 decks below in a single `.apkg` import (100% sentence word coverage) |
 | **`TonePairs.apkg`** | Upgraded (in-place) | 80 notes / 160 cards | Human (Commons + Forvo) | **1 clip per word** (no double playback); original GUIDs preserved |
 | **`ToneSyllables.apkg`** | Upgraded (in-place) | 100 notes / 100 cards | Human (Forvo) | **1 clip per syllable** (no double playback or back auto-replay); original GUIDs preserved |
 | **`HSK1.apkg`** | Upgraded (in-place) | 426 notes / 579 cards | Human (Forvo words) + `edge-tts` | **1 clip per word & sentence**; strictly HSK 1 vocabulary; **Hanzi + Audio visible on front**; all 426 original GUIDs preserved |
 | **`HSK2_Words.apkg`** | **New** | 150 notes / 300 cards | Free `edge-tts` (4 voices) | 150 official HSK 2 word flashcards (15 lessons) — **Read & Listen (Hanzi + Audio)** + **Speak (English → Mandarin)** |
 | **`HSK3_Words.apkg`** | **New** | 300 notes / 600 cards | Free `edge-tts` (4 voices) | 300 core HSK 3 word flashcards (20 lessons) — **Read & Listen (Hanzi + Audio)** + **Speak (English → Mandarin)** |
+| **`Bonus_Words.apkg`** | **New** | 45 notes / 90 cards | Free `edge-tts` (4 voices) | 45 extra words appearing across HSK 2/3/Spoken examples so **every** word in every sentence has its own card |
 | **`Conversational_Words.apkg`** | **New** | 60 notes / 120 cards | Free `edge-tts` (4 voices) | 60 everyday spoken words & short phrases (4 groups) — **Read & Listen (Hanzi + Audio)** + **Speak** |
 
 ---
