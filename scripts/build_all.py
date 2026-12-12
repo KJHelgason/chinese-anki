@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build all 5 individual Mandarin Anki decks plus one combined dist/Chinese_All.apkg."""
+"""Build all 6 individual Mandarin Anki decks plus one combined dist/Chinese_All.apkg."""
 from pathlib import Path
 import genanki
 
@@ -7,6 +7,7 @@ import build_tone_pairs
 import build_tone_syllables
 import build_hsk1
 import build_hsk2
+import build_hsk3
 import build_conversational
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +24,7 @@ def main() -> None:
         build_tone_syllables,
         build_hsk1,
         build_hsk2,
+        build_hsk3,
         build_conversational,
     ):
         decks, media = mod.build()

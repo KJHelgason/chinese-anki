@@ -21,8 +21,9 @@ ALL_DECKS = [
     "TonePairs.apkg",
     "ToneSyllables.apkg",
     "HSK1.apkg",
-    "HSK2_Spoken.apkg",
-    "Conversational_Mandarin.apkg",
+    "HSK2_Words.apkg",
+    "HSK3_Words.apkg",
+    "Conversational_Words.apkg",
 ]
 UPGRADED_DECKS = ["TonePairs.apkg", "ToneSyllables.apkg", "HSK1.apkg"]
 
@@ -158,7 +159,7 @@ def main() -> None:
             print("  -", e)
         raise SystemExit(1)
 
-    print(f"\nALL 6 PACKAGES VERIFIED CLEAN! Total unique notes: {len(global_guids)}")
+    print(f"\nALL 7 PACKAGES VERIFIED CLEAN! Total unique notes: {len(global_guids)}")
 
 
 if __name__ == "__main__":

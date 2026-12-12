@@ -2,9 +2,10 @@
 """Generate crisp single-clip Mandarin neural TTS audio via free edge-tts.
 
 Generates (skips already-existing non-empty files unless --force):
-  - Upgraded HSK 1 natural sentences & dialogues -> media/hsk1/hsk1u_*.mp3
-  - HSK 2 Spoken Core words, sentences & dialogues -> media/hsk2/*.mp3
-  - Conversational Bridge phrases, frames & dialogues -> media/conversational/*.mp3
+  - HSK 1 sentences & dialogues -> media/hsk1/hsk1u_*.mp3 (words keep Forvo human audio)
+  - HSK 2 words & sentences     -> media/hsk2/hsk2_*.mp3
+  - HSK 3 words & sentences     -> media/hsk3/hsk3_*.mp3
+  - Spoken words & sentences    -> media/conversational/conv_*.mp3
 """
 import asyncio
 import hashlib
@@ -18,8 +19,9 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "data"))
 from hsk1_data import LESSONS as HSK1_LESSONS  # noqa: E402
 from hsk1_extra import SENTENCES as HSK1_EXTRA, DIALOGUES as HSK1_DIALOGUES  # noqa: E402
-from hsk2_data import THEMES as HSK2_THEMES, DIALOGUES as HSK2_DIALOGUES  # noqa: E402
-from conversational_data import FILLERS, FRAMES, WORKPLACE_DIALOGUES  # noqa: E402
+from hsk2_data import LESSONS as HSK2_LESSONS  # noqa: E402
+from hsk3_data import LESSONS as HSK3_LESSONS  # noqa: E402
+from conversational_data import GROUPS as CONV_GROUPS  # noqa: E402
 
 MANIFEST_DIR = ROOT / "data" / "manifests"
 MANIFEST_DIR.mkdir(parents=True, exist_ok=True)
@@ -35,7 +37,6 @@ MALE = ["zh-CN-YunxiNeural", "zh-CN-YunyangNeural"]
 
 
 def clean_tts(text: str) -> str:
-    """Clean display punctuation so TTS speaks naturally."""
     t = text.replace("……", "，").replace("...", "，")
     t = t.replace(" / ", "，").replace("/", "，")
     t = re.sub(r"[“”\"']", "", t)
@@ -47,9 +48,9 @@ def short_hash(text: str) -> str:
 
 
 def collect_jobs():
-    jobs = []  # (dir_path, filename, text, voice)
+    jobs = []
 
-    # 1. HSK 1 upgraded sentences & dialogues (words keep Forvo human recordings!)
+    # 1. HSK 1 sentences & dialogues (words keep Forvo human recordings!)
     hsk1_dir = ROOT / "media" / "hsk1"
     hsk1_dir.mkdir(parents=True, exist_ok=True)
     hsk1_m = {}
@@ -75,67 +76,60 @@ def collect_jobs():
             jobs.append((hsk1_dir, fq, clean_tts(q), v1))
             jobs.append((hsk1_dir, fa, clean_tts(a), v2))
 
-    # 2. HSK 2 Spoken Core (words + sentences + dialogues)
+    # 2. HSK 2 words & sentences
     hsk2_dir = ROOT / "media" / "hsk2"
     hsk2_dir.mkdir(parents=True, exist_ok=True)
     hsk2_m = {}
     k = 0
-    for num, _, _, ws in HSK2_THEMES:
+    for num, _, _, ws in HSK2_LESSONS:
         for i, (hz, _py, _m, sent, _spy, _sen) in enumerate(ws, 1):
             fw = f"hsk2_w_{num:02}_{i:02}_{short_hash(hz)}.mp3"
             fs = f"hsk2_s_{num:02}_{i:02}_{short_hash(sent)}.mp3"
             hsk2_m[f"word:{num}:{i}"] = fw
             hsk2_m[f"sent:{num}:{i}"] = fs
-            voice = VOICES_ALL[k % len(VOICES_ALL)]
-            jobs.append((hsk2_dir, fw, clean_tts(hz), voice))
+            jobs.append((hsk2_dir, fw, clean_tts(hz), VOICES_ALL[k % len(VOICES_ALL)]))
             jobs.append((hsk2_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
             k += 1
-        for i, (q, _qp, _qe, a, _ap, _ae) in enumerate(HSK2_DIALOGUES[num], 1):
-            fq = f"hsk2_d_{num:02}_{i:02}_q_{short_hash(q)}.mp3"
-            fa = f"hsk2_d_{num:02}_{i:02}_a_{short_hash(a)}.mp3"
-            hsk2_m[f"dlg:{num}:{i}:q"] = fq
-            hsk2_m[f"dlg:{num}:{i}:a"] = fa
-            v1 = FEMALE[i % len(FEMALE)] if num % 2 else MALE[i % len(MALE)]
-            v2 = MALE[i % len(MALE)] if num % 2 else FEMALE[i % len(FEMALE)]
-            jobs.append((hsk2_dir, fq, clean_tts(q), v1))
-            jobs.append((hsk2_dir, fa, clean_tts(a), v2))
 
-    # 3. Conversational Bridge (fillers + frames + workplace dialogues)
+    # 3. HSK 3 words & sentences
+    hsk3_dir = ROOT / "media" / "hsk3"
+    hsk3_dir.mkdir(parents=True, exist_ok=True)
+    hsk3_m = {}
+    k = 0
+    for num, _, _, ws in HSK3_LESSONS:
+        for i, (hz, _py, _m, sent, _spy, _sen) in enumerate(ws, 1):
+            fw = f"hsk3_w_{num:02}_{i:02}_{short_hash(hz)}.mp3"
+            fs = f"hsk3_s_{num:02}_{i:02}_{short_hash(sent)}.mp3"
+            hsk3_m[f"word:{num}:{i}"] = fw
+            hsk3_m[f"sent:{num}:{i}"] = fs
+            jobs.append((hsk3_dir, fw, clean_tts(hz), VOICES_ALL[k % len(VOICES_ALL)]))
+            jobs.append((hsk3_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
+            k += 1
+
+    # 4. Spoken everyday words & phrases
     conv_dir = ROOT / "media" / "conversational"
     conv_dir.mkdir(parents=True, exist_ok=True)
     conv_m = {}
-    for i, (phrase, _py, _m, _note, ex_zh, _ex_py, _ex_en) in enumerate(FILLERS, 1):
-        fp = f"conv_f_{i:02}_p_{short_hash(phrase)}.mp3"
-        fe = f"conv_f_{i:02}_e_{short_hash(ex_zh)}.mp3"
-        conv_m[f"filler:{i}:phrase"] = fp
-        conv_m[f"filler:{i}:example"] = fe
-        jobs.append((conv_dir, fp, clean_tts(phrase), VOICES_ALL[i % len(VOICES_ALL)]))
-        jobs.append((conv_dir, fe, clean_tts(ex_zh), VOICES_ALL[(i + 1) % len(VOICES_ALL)]))
+    k = 0
+    for num, _, _, items in CONV_GROUPS:
+        for i, (hz, _py, _m, _u, sent, _spy, _sen) in enumerate(items, 1):
+            fp = f"conv_p_{num:02}_{i:02}_{short_hash(hz)}.mp3"
+            fs = f"conv_s_{num:02}_{i:02}_{short_hash(sent)}.mp3"
+            conv_m[f"phrase:{num}:{i}"] = fp
+            conv_m[f"sent:{num}:{i}"] = fs
+            jobs.append((conv_dir, fp, clean_tts(hz), VOICES_ALL[k % len(VOICES_ALL)]))
+            jobs.append((conv_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
+            k += 1
 
-    for i, (_fzh, _fpy, _fm, _pen, ex_zh, _ex_py, _ex_en) in enumerate(FRAMES, 1):
-        fe = f"conv_g_{i:02}_{short_hash(ex_zh)}.mp3"
-        conv_m[f"frame:{i}"] = fe
-        jobs.append((conv_dir, fe, clean_tts(ex_zh), VOICES_ALL[i % len(VOICES_ALL)]))
-
-    for i, (_topic, q, _qp, _qe, a, _ap, _ae) in enumerate(WORKPLACE_DIALOGUES, 1):
-        fq = f"conv_d_{i:02}_q_{short_hash(q)}.mp3"
-        fa = f"conv_d_{i:02}_a_{short_hash(a)}.mp3"
-        conv_m[f"dlg:{i}:q"] = fq
-        conv_m[f"dlg:{i}:a"] = fa
-        v1 = FEMALE[i % len(FEMALE)] if i % 2 else MALE[i % len(MALE)]
-        v2 = MALE[i % len(MALE)] if i % 2 else FEMALE[i % len(FEMALE)]
-        jobs.append((conv_dir, fq, clean_tts(q), v1))
-        jobs.append((conv_dir, fa, clean_tts(a), v2))
-
-    return jobs, hsk1_m, hsk2_m, conv_m
+    return jobs, hsk1_m, hsk2_m, hsk3_m, conv_m
 
 
 async def run(force: bool = False) -> None:
-    jobs, hsk1_m, hsk2_m, conv_m = collect_jobs()
+    jobs, hsk1_m, hsk2_m, hsk3_m, conv_m = collect_jobs()
     todo = [j for j in jobs if force or not ((j[0] / j[1]).exists() and (j[0] / j[1]).stat().st_size > 100)]
     print(f"Total clips: {len(jobs)} | Generating: {len(todo)} | Cached: {len(jobs) - len(todo)}")
 
-    sem = asyncio.Semaphore(8)
+    sem = asyncio.Semaphore(10)
     failed = []
     done = 0
 
@@ -165,6 +159,9 @@ async def run(force: bool = False) -> None:
     )
     (MANIFEST_DIR / "hsk2-audio-manifest.json").write_text(
         json.dumps(hsk2_m, ensure_ascii=False, indent=1), encoding="utf-8"
+    )
+    (MANIFEST_DIR / "hsk3-audio-manifest.json").write_text(
+        json.dumps(hsk3_m, ensure_ascii=False, indent=1), encoding="utf-8"
     )
     (MANIFEST_DIR / "conversational-audio-manifest.json").write_text(
         json.dumps(conv_m, ensure_ascii=False, indent=1), encoding="utf-8"
