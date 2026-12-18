@@ -22,6 +22,7 @@ from hsk1_extra import SENTENCES as HSK1_EXTRA, DIALOGUES as HSK1_DIALOGUES  # n
 from hsk2_data import LESSONS as HSK2_LESSONS  # noqa: E402
 from hsk3_data import LESSONS as HSK3_LESSONS  # noqa: E402
 from bonus_words_data import GROUPS as BONUS_GROUPS  # noqa: E402
+from topics_data import FRUITS_VEGGIES, COLORS, BEIJING_SLANG  # noqa: E402
 from conversational_data import GROUPS as CONV_GROUPS  # noqa: E402
 
 MANIFEST_DIR = ROOT / "data" / "manifests"
@@ -38,7 +39,8 @@ MALE = ["zh-CN-YunxiNeural", "zh-CN-YunyangNeural"]
 
 
 def clean_tts(text: str) -> str:
-    t = text.replace("……", "，").replace("...", "，")
+    t = text.replace("……", "，").replace("...", "，").replace("——", "，")
+    t = t.replace("666", "六六六")
     t = t.replace(" / ", "，").replace("/", "，")
     t = re.sub(r"[“”\"']", "", t)
     return t.strip(" ，")
@@ -137,11 +139,27 @@ def collect_jobs():
             jobs.append((conv_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
             k += 1
 
-    return jobs, hsk1_m, hsk2_m, hsk3_m, bonus_m, conv_m
+    # 6. Topic decks (Fruits & Veggies, Colors, Beijing Slang)
+    topics_dir = ROOT / "media" / "topics"
+    topics_dir.mkdir(parents=True, exist_ok=True)
+    topics_m = {}
+    k = 0
+    for key, items in (("fv", FRUITS_VEGGIES), ("col", COLORS), ("bj", BEIJING_SLANG)):
+        for i, (hz, _py, _m, _n, sent, _spy, _sen, tts_override) in enumerate(items, 1):
+            spoken_word = tts_override or hz
+            fw = f"topic_{key}_{i:02}_w_{short_hash(spoken_word)}.mp3"
+            fs = f"topic_{key}_{i:02}_s_{short_hash(sent)}.mp3"
+            topics_m[f"{key}:{i}:word"] = fw
+            topics_m[f"{key}:{i}:sent"] = fs
+            jobs.append((topics_dir, fw, clean_tts(spoken_word), VOICES_ALL[k % len(VOICES_ALL)]))
+            jobs.append((topics_dir, fs, clean_tts(sent), VOICES_ALL[(k + 1) % len(VOICES_ALL)]))
+            k += 1
+
+    return jobs, hsk1_m, hsk2_m, hsk3_m, bonus_m, conv_m, topics_m
 
 
 async def run(force: bool = False) -> None:
-    jobs, hsk1_m, hsk2_m, hsk3_m, bonus_m, conv_m = collect_jobs()
+    jobs, hsk1_m, hsk2_m, hsk3_m, bonus_m, conv_m, topics_m = collect_jobs()
     todo = [j for j in jobs if force or not ((j[0] / j[1]).exists() and (j[0] / j[1]).stat().st_size > 100)]
     print(f"Total clips: {len(jobs)} | Generating: {len(todo)} | Cached: {len(jobs) - len(todo)}")
 
@@ -184,6 +202,9 @@ async def run(force: bool = False) -> None:
     )
     (MANIFEST_DIR / "conversational-audio-manifest.json").write_text(
         json.dumps(conv_m, ensure_ascii=False, indent=1), encoding="utf-8"
+    )
+    (MANIFEST_DIR / "topics-audio-manifest.json").write_text(
+        json.dumps(topics_m, ensure_ascii=False, indent=1), encoding="utf-8"
     )
 
     if failed:

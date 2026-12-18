@@ -10,6 +10,7 @@ import build_hsk2
 import build_hsk3
 import build_bonus
 import build_conversational
+import build_topics
 
 ROOT = Path(__file__).resolve().parent.parent
 COMBINED_OUT = ROOT / "dist" / "Chinese_All.apkg"
@@ -28,6 +29,7 @@ def main() -> None:
         build_hsk3,
         build_bonus,
         build_conversational,
+        build_topics,
     ):
         decks, media = mod.build()
         all_decks.extend(decks)
