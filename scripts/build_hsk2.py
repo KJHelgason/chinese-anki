@@ -69,9 +69,9 @@ word_model = genanki.Model(
     templates=[
         {
             "name": "Read & Listen",
-            "qfmt": '<div class="hanzi">{{Hanzi}}</div>{{Audio}}',
+            "qfmt": '<div class="hanzi">{{Hanzi}}</div>',
             "afmt": (
-                '<div class="hanzi">{{Hanzi}}</div><hr id="answer">'
+                '<div class="hanzi">{{Hanzi}}</div><hr id="answer">{{Audio}}'
                 '<div class="pinyin">{{Pinyin}}</div>'
                 '<div class="meaning">{{Meaning}}</div>' + WORD_EX
             ),

@@ -103,9 +103,9 @@ sent_model = genanki.Model(
     templates=[
         {
             "name": "Listening",
-            "qfmt": '<div class="sent">{{Sentence}}</div>{{Audio}}',
+            "qfmt": '<div class="sent">{{Sentence}}</div>',
             "afmt": (
-                '<div class="sent">{{Sentence}}</div><hr id="answer">'
+                '<div class="sent">{{Sentence}}</div><hr id="answer">{{Audio}}'
                 '<div class="pinyin">{{Pinyin}}</div>'
                 '<div class="meaning">{{English}}</div>'
                 '<div class="lesson">{{Lesson}} &nbsp;·&nbsp; {{KeyWord}}</div>'
@@ -136,11 +136,11 @@ dlg_model = genanki.Model(
         {
             "name": "Respond",
             "qfmt": (
-                '<div class="role">question</div><div class="sent">{{Question}}</div>{{QuestionAudio}}'
-                '<div class="prompt" style="margin-top:18px">Say an answer, then flip</div>'
+                '<div class="role">question</div><div class="sent">{{Question}}</div>'
+                '<div class="prompt" style="margin-top:18px">Read aloud &amp; say an answer, then flip</div>'
             ),
             "afmt": (
-                '<div class="role">question</div><div class="sent">{{Question}}</div>'
+                '<div class="role">question</div><div class="sent">{{Question}}</div>{{QuestionAudio}}'
                 '<div class="pinyin">{{QuestionPinyin}}</div>'
                 '<div class="meaning">{{QuestionEnglish}}</div>'
                 '<hr id="answer"><div class="role">answer</div>'
