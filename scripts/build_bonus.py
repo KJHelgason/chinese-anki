@@ -9,6 +9,7 @@ import json
 import sys
 from pathlib import Path
 import genanki
+from sentence_model import sentence_model
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "data"))
@@ -116,6 +117,14 @@ def build():
             n.guid = genanki.guid_for("bonus-word-v1", num, hz)
             deck.add_note(n)
 
+            ns = genanki.Note(
+                model=sentence_model,
+                tags=["extra-words", f"group-{num:02}", "sentence"],
+                fields=[sent, spy, sen, snd(fs), hz, label],
+            )
+            ns.guid = genanki.guid_for("bonus-sent-v1", num, hz)
+            deck.add_note(ns)
+
         decks.append(deck)
 
     missing = [m for m in media if not Path(m).exists()]
@@ -124,7 +133,7 @@ def build():
 
     genanki.Package(decks, media_files=sorted(media)).write_to_file(str(OUT))
     nw = sum(len(ws) for _, _, _, ws in GROUPS)
-    print(f"Bonus_Words: {len(decks)} groups | words {nw} (x2 = {nw*2} cards) | media {len(media)} -> {OUT.name} ({OUT.stat().st_size/1e6:.1f} MB)")
+    print(f"Bonus_Words: {len(decks)} groups | words {nw} (x2) + sentences {nw} = {nw*3} cards | media {len(media)} -> {OUT.name} ({OUT.stat().st_size/1e6:.1f} MB)")
     return decks, media
 
 

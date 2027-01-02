@@ -12,6 +12,7 @@ import json
 import sys
 from pathlib import Path
 import genanki
+from sentence_model import sentence_model
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "data"))
@@ -133,6 +134,14 @@ def build():
             n.guid = genanki.guid_for("topic-v1", key, hz)
             deck.add_note(n)
 
+            ns = genanki.Note(
+                model=sentence_model,
+                tags=["topic", f"topic-{key}", "sentence"],
+                fields=[sent, spy, sen, snd(fs), hz, label],
+            )
+            ns.guid = genanki.guid_for("topic-sent-v1", key, hz)
+            deck.add_note(ns)
+
         missing = [m for m in deck_media if not Path(m).exists()]
         if missing:
             raise SystemExit(f"Missing topic media ({key}): {missing[:5]}")
@@ -140,7 +149,7 @@ def build():
         out_path = DIST / out_name
         genanki.Package(deck, media_files=sorted(deck_media)).write_to_file(str(out_path))
         print(
-            f"{out_name:28} | notes {len(items):2} (x2 = {len(items)*2:2} cards) "
+            f"{out_name:28} | words {len(items):2} (x2) + sentences {len(items):2} = {len(items)*3:3} cards "
             f"| media {len(deck_media):2} ({out_path.stat().st_size/1e6:.1f} MB)"
         )
         all_decks.append(deck)
